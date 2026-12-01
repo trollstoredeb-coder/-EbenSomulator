@@ -1,0 +1,1282 @@
+{
+  "schema_version": 1,
+  "batch": 5,
+  "category": "phones",
+  "description": "Пятая партия: 50 смартфонов Huawei, HONOR, OPPO, vivo и realme. Цены являются игровыми оценками, а не текущими рыночными котировками.",
+  "devices": [
+    {
+      "id": "android-brands-001",
+      "brand": "Huawei",
+      "model": "HUAWEI Pura 80 Ultra",
+      "category": "phone",
+      "year": 2025,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 512,
+          "market_price_rub": 140700,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://consumer.huawei.com/en/phones/pura80-ultra/specs/"
+      ]
+    },
+    {
+      "id": "android-brands-002",
+      "brand": "Huawei",
+      "model": "HUAWEI Pura 80 Pro",
+      "category": "phone",
+      "year": 2025,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 512,
+          "market_price_rub": 113900,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://consumer.huawei.com/en/phones/pura80-pro/specs/"
+      ]
+    },
+    {
+      "id": "android-brands-003",
+      "brand": "Huawei",
+      "model": "HUAWEI Pura 80",
+      "category": "phone",
+      "year": 2025,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 256,
+          "market_price_rub": 80000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 256,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://consumer.huawei.com/en/phones/pura80/specs/"
+      ]
+    },
+    {
+      "id": "android-brands-004",
+      "brand": "Huawei",
+      "model": "HUAWEI Mate 70 Pro",
+      "category": "phone",
+      "year": 2024,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 512,
+          "market_price_rub": 105900,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://consumer.huawei.com/en/phones/mate70-pro/specs/"
+      ]
+    },
+    {
+      "id": "android-brands-005",
+      "brand": "Huawei",
+      "model": "HUAWEI Mate 70",
+      "category": "phone",
+      "year": 2024,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 256,
+          "market_price_rub": 75400,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 256,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://consumer.huawei.com/en/phones/mate70/specs/"
+      ]
+    },
+    {
+      "id": "android-brands-006",
+      "brand": "Huawei",
+      "model": "HUAWEI Mate X6",
+      "category": "phone",
+      "year": 2024,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 512,
+          "market_price_rub": 160800,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://consumer.huawei.com/en/phones/mate-x6/specs/"
+      ]
+    },
+    {
+      "id": "android-brands-007",
+      "brand": "Huawei",
+      "model": "HUAWEI Mate XT ULTIMATE DESIGN",
+      "category": "phone",
+      "year": 2024,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 1024,
+          "market_price_rub": 395000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 1024,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://consumer.huawei.com/en/phones/mate-xt-ultimate-design/specs/"
+      ]
+    },
+    {
+      "id": "android-brands-008",
+      "brand": "Huawei",
+      "model": "HUAWEI Pura 70 Ultra",
+      "category": "phone",
+      "year": 2024,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 512,
+          "market_price_rub": 127300,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://consumer.huawei.com/en/phones/pura70-ultra/specs/"
+      ]
+    },
+    {
+      "id": "android-brands-009",
+      "brand": "Huawei",
+      "model": "HUAWEI Pura 70 Pro",
+      "category": "phone",
+      "year": 2024,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 512,
+          "market_price_rub": 99200,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://consumer.huawei.com/en/phones/pura70-pro/specs/"
+      ]
+    },
+    {
+      "id": "android-brands-010",
+      "brand": "Huawei",
+      "model": "HUAWEI nova 13 Pro",
+      "category": "phone",
+      "year": 2024,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 512,
+          "market_price_rub": 56300,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://consumer.huawei.com/en/phones/nova-13-pro/specs/"
+      ]
+    },
+    {
+      "id": "android-brands-011",
+      "brand": "HONOR",
+      "model": "HONOR Magic8 Pro",
+      "category": "phone",
+      "year": 2025,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 512,
+          "market_price_rub": 123300,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.honor.com/global/phones/honor-magic8-pro/"
+      ]
+    },
+    {
+      "id": "android-brands-012",
+      "brand": "HONOR",
+      "model": "HONOR Magic7 Pro",
+      "category": "phone",
+      "year": 2025,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 512,
+          "market_price_rub": 104500,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.honor.com/eurasia/phones/honor-magic7-pro/spec/"
+      ]
+    },
+    {
+      "id": "android-brands-013",
+      "brand": "HONOR",
+      "model": "HONOR Magic7",
+      "category": "phone",
+      "year": 2025,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 512,
+          "market_price_rub": 88400,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.honor.com/global/phones/honor-magic7/"
+      ]
+    },
+    {
+      "id": "android-brands-014",
+      "brand": "HONOR",
+      "model": "HONOR Magic V5",
+      "category": "phone",
+      "year": 2025,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 512,
+          "market_price_rub": 180900,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.honor.com/global/phones/honor-magic-v5/"
+      ]
+    },
+    {
+      "id": "android-brands-015",
+      "brand": "HONOR",
+      "model": "HONOR Magic V3",
+      "category": "phone",
+      "year": 2024,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 512,
+          "market_price_rub": 147400,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.honor.com/global/phones/honor-magic-v3/"
+      ]
+    },
+    {
+      "id": "android-brands-016",
+      "brand": "HONOR",
+      "model": "HONOR Magic6 Pro",
+      "category": "phone",
+      "year": 2024,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 512,
+          "market_price_rub": 87100,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.honor.com/global/phones/honor-magic6-pro/"
+      ]
+    },
+    {
+      "id": "android-brands-017",
+      "brand": "HONOR",
+      "model": "HONOR 400 Pro",
+      "category": "phone",
+      "year": 2025,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 512,
+          "market_price_rub": 65700,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.honor.com/global/phones/honor-400-pro/"
+      ]
+    },
+    {
+      "id": "android-brands-018",
+      "brand": "HONOR",
+      "model": "HONOR 400",
+      "category": "phone",
+      "year": 2025,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 256,
+          "market_price_rub": 41800,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 256,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.honor.com/global/phones/honor-400/"
+      ]
+    },
+    {
+      "id": "android-brands-019",
+      "brand": "HONOR",
+      "model": "HONOR 200 Pro",
+      "category": "phone",
+      "year": 2024,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 512,
+          "market_price_rub": 54900,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.honor.com/global/phones/honor-200-pro/"
+      ]
+    },
+    {
+      "id": "android-brands-020",
+      "brand": "HONOR",
+      "model": "HONOR 200",
+      "category": "phone",
+      "year": 2024,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 256,
+          "market_price_rub": 34800,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 256,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.honor.com/global/phones/honor-200/"
+      ]
+    },
+    {
+      "id": "android-brands-021",
+      "brand": "OPPO",
+      "model": "OPPO Find X9 Pro",
+      "category": "phone",
+      "year": 2025,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 512,
+          "market_price_rub": 119300,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.oppo.com/en/smartphones/series-find-x/find-x9-pro/specs/"
+      ]
+    },
+    {
+      "id": "android-brands-022",
+      "brand": "OPPO",
+      "model": "OPPO Find X9",
+      "category": "phone",
+      "year": 2025,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 256,
+          "market_price_rub": 80000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 256,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.oppo.com/en/smartphones/series-find-x/find-x9/specs/"
+      ]
+    },
+    {
+      "id": "android-brands-023",
+      "brand": "OPPO",
+      "model": "OPPO Find X8 Pro",
+      "category": "phone",
+      "year": 2024,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 512,
+          "market_price_rub": 96500,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.oppo.com/en/smartphones/series-find-x/find-x8-pro/specs/"
+      ]
+    },
+    {
+      "id": "android-brands-024",
+      "brand": "OPPO",
+      "model": "OPPO Find X8",
+      "category": "phone",
+      "year": 2024,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 256,
+          "market_price_rub": 68400,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 512,
+          "market_price_rub": 79100,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.oppo.com/en/smartphones/series-find-x/find-x8/specs/"
+      ]
+    },
+    {
+      "id": "android-brands-025",
+      "brand": "OPPO",
+      "model": "OPPO Reno14 Pro 5G",
+      "category": "phone",
+      "year": 2025,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 512,
+          "market_price_rub": 65700,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.oppo.com/en/smartphones/series-reno/reno14-pro/specs/"
+      ]
+    },
+    {
+      "id": "android-brands-026",
+      "brand": "OPPO",
+      "model": "OPPO Reno14 5G",
+      "category": "phone",
+      "year": 2025,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 256,
+          "market_price_rub": 45200,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 256,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.oppo.com/en/smartphones/series-reno/reno14/specs/"
+      ]
+    },
+    {
+      "id": "android-brands-027",
+      "brand": "OPPO",
+      "model": "OPPO Reno13 Pro 5G",
+      "category": "phone",
+      "year": 2024,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 512,
+          "market_price_rub": 59000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.oppo.com/en/smartphones/series-reno/reno13-pro/specs/"
+      ]
+    },
+    {
+      "id": "android-brands-028",
+      "brand": "OPPO",
+      "model": "OPPO Reno13 5G",
+      "category": "phone",
+      "year": 2024,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 256,
+          "market_price_rub": 40600,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 256,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.oppo.com/en/smartphones/series-reno/reno13/specs/"
+      ]
+    },
+    {
+      "id": "android-brands-029",
+      "brand": "OPPO",
+      "model": "OPPO Reno12 Pro 5G",
+      "category": "phone",
+      "year": 2024,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 512,
+          "market_price_rub": 48200,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.oppo.com/en/smartphones/series-reno/reno12-pro/specs/"
+      ]
+    },
+    {
+      "id": "android-brands-030",
+      "brand": "OPPO",
+      "model": "OPPO Reno12 5G",
+      "category": "phone",
+      "year": 2024,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 256,
+          "market_price_rub": 33600,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 256,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.oppo.com/en/smartphones/series-reno/reno12/specs/"
+      ]
+    },
+    {
+      "id": "android-brands-031",
+      "brand": "vivo",
+      "model": "vivo X300 Pro",
+      "category": "phone",
+      "year": 2025,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 512,
+          "market_price_rub": 113900,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.vivo.com/eu/products/param/x300-pro"
+      ]
+    },
+    {
+      "id": "android-brands-032",
+      "brand": "vivo",
+      "model": "vivo X300",
+      "category": "phone",
+      "year": 2025,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 256,
+          "market_price_rub": 78900,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 256,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.vivo.com/eu/products/param/x300"
+      ]
+    },
+    {
+      "id": "android-brands-033",
+      "brand": "vivo",
+      "model": "vivo X200 Pro",
+      "category": "phone",
+      "year": 2024,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 512,
+          "market_price_rub": 101800,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.vivo.com/eu/products/param/x200-pro"
+      ]
+    },
+    {
+      "id": "android-brands-034",
+      "brand": "vivo",
+      "model": "vivo X200",
+      "category": "phone",
+      "year": 2024,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 256,
+          "market_price_rub": 71900,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 512,
+          "market_price_rub": 83100,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.vivo.com/eu/products/param/x200"
+      ]
+    },
+    {
+      "id": "android-brands-035",
+      "brand": "vivo",
+      "model": "vivo X100 Pro",
+      "category": "phone",
+      "year": 2023,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 512,
+          "market_price_rub": 87100,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.vivo.com/eu/products/param/x100-pro"
+      ]
+    },
+    {
+      "id": "android-brands-036",
+      "brand": "vivo",
+      "model": "vivo X100",
+      "category": "phone",
+      "year": 2023,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 256,
+          "market_price_rub": 60300,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 256,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.vivo.com/eu/products/param/x100"
+      ]
+    },
+    {
+      "id": "android-brands-037",
+      "brand": "vivo",
+      "model": "vivo V50",
+      "category": "phone",
+      "year": 2025,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 512,
+          "market_price_rub": 52300,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.vivo.com/eu/products/param/v50"
+      ]
+    },
+    {
+      "id": "android-brands-038",
+      "brand": "vivo",
+      "model": "vivo V40 Pro",
+      "category": "phone",
+      "year": 2024,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 512,
+          "market_price_rub": 56300,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.vivo.com/eu/products/param/v40-pro"
+      ]
+    },
+    {
+      "id": "android-brands-039",
+      "brand": "vivo",
+      "model": "vivo V40",
+      "category": "phone",
+      "year": 2024,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 256,
+          "market_price_rub": 38300,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 256,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.vivo.com/eu/products/param/v40"
+      ]
+    },
+    {
+      "id": "android-brands-040",
+      "brand": "vivo",
+      "model": "vivo Y300 Pro",
+      "category": "phone",
+      "year": 2024,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 256,
+          "market_price_rub": 27800,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 256,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.vivo.com/"
+      ]
+    },
+    {
+      "id": "android-brands-041",
+      "brand": "realme",
+      "model": "realme GT 8 Pro",
+      "category": "phone",
+      "year": 2025,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 512,
+          "market_price_rub": 99200,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.realme.com/global/realme-gt-8-pro/specs"
+      ]
+    },
+    {
+      "id": "android-brands-042",
+      "brand": "realme",
+      "model": "realme GT 7 Pro",
+      "category": "phone",
+      "year": 2024,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 256,
+          "market_price_rub": 75400,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 512,
+          "market_price_rub": 87100,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.realme.com/global/realme-gt-7-pro/specs"
+      ]
+    },
+    {
+      "id": "android-brands-043",
+      "brand": "realme",
+      "model": "realme GT 7",
+      "category": "phone",
+      "year": 2025,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 512,
+          "market_price_rub": 72400,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.realme.com/global/realme-gt-7/specs"
+      ]
+    },
+    {
+      "id": "android-brands-044",
+      "brand": "realme",
+      "model": "realme GT 6",
+      "category": "phone",
+      "year": 2024,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 256,
+          "market_price_rub": 54500,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 512,
+          "market_price_rub": 63000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.realme.com/global/realme-gt-6/specs"
+      ]
+    },
+    {
+      "id": "android-brands-045",
+      "brand": "realme",
+      "model": "realme GT 6T",
+      "category": "phone",
+      "year": 2024,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 256,
+          "market_price_rub": 40600,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 256,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.realme.com/global/realme-gt-6t/specs"
+      ]
+    },
+    {
+      "id": "android-brands-046",
+      "brand": "realme",
+      "model": "realme 14 Pro+ 5G",
+      "category": "phone",
+      "year": 2025,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 512,
+          "market_price_rub": 52300,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.realme.com/global/realme-14-pro-plus-5g/specs"
+      ]
+    },
+    {
+      "id": "android-brands-047",
+      "brand": "realme",
+      "model": "realme 14 Pro 5G",
+      "category": "phone",
+      "year": 2025,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 256,
+          "market_price_rub": 34800,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 256,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.realme.com/global/realme-14-pro-5g/specs"
+      ]
+    },
+    {
+      "id": "android-brands-048",
+      "brand": "realme",
+      "model": "realme 13 Pro+ 5G",
+      "category": "phone",
+      "year": 2024,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 512,
+          "market_price_rub": 46900,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.realme.com/global/realme-13-pro-plus-5g/specs"
+      ]
+    },
+    {
+      "id": "android-brands-049",
+      "brand": "realme",
+      "model": "realme 13 Pro 5G",
+      "category": "phone",
+      "year": 2024,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 256,
+          "market_price_rub": 32500,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 256,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.realme.com/global/realme-13-pro-5g/specs"
+      ]
+    },
+    {
+      "id": "android-brands-050",
+      "brand": "realme",
+      "model": "realme 12 Pro+ 5G",
+      "category": "phone",
+      "year": 2024,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 256,
+          "market_price_rub": 31300,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 256,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.realme.com/global/realme-12-pro-plus-5g/specs"
+      ]
+    }
+  ]
+}
