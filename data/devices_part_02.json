@@ -316,7 +316,7 @@
           "price_status": "game_estimate_not_live_market_quote"
         }
       ],
-      "max_memory_gb": 256,
+      "max_memory_gb": 128,
       "max_memory_status": "derived_from_verified_configurations",
       "colors": [],
       "colors_status": "unverified",
