@@ -40,7 +40,7 @@ node validate-data.js
 
 ## Текущая база
 
-Первая партия содержит 50 моделей Apple iPhone, вторая — 50 моделей Samsung Galaxy, третья — 50 моделей Xiaomi, Redmi и POCO, четвёртая — 50 моделей Google Pixel, OnePlus, Motorola, Nothing и Sony, пятая — 50 моделей Huawei, HONOR, OPPO, vivo и realme, шестая — 50 моделей ASUS, nubia, TECNO, Infinix и MEIZU, седьмая — 50 более ранних Samsung Galaxy (всего 350 телефонов). Годы и конфигурации памяти сверены с Apple Support. Ёмкость аккумулятора в mAh и цвета, которые не удалось надёжно подтвердить в рамках партии, явно отмечены как `unverified`. Цены — игровые оценки для баланса, не реальные котировки рынка.
+Первая партия содержит 50 моделей Apple iPhone, вторая — 50 моделей Samsung Galaxy, третья — 50 моделей Xiaomi, Redmi и POCO, четвёртая — 50 моделей Google Pixel, OnePlus, Motorola, Nothing и Sony, пятая — 50 моделей Huawei, HONOR, OPPO, vivo и realme, шестая — 50 моделей ASUS, nubia, TECNO, Infinix и MEIZU, седьмая — 50 более ранних Samsung Galaxy, восьмая — 50 более ранних Xiaomi, Redmi и POCO (всего 400 телефонов). Годы и конфигурации памяти сверены с Apple Support. Ёмкость аккумулятора в mAh и цвета, которые не удалось надёжно подтвердить в рамках партии, явно отмечены как `unverified`. Цены — игровые оценки для баланса, не реальные котировки рынка.
 
 ## Этапы разработки
 
