@@ -1,0 +1,1258 @@
+{
+  "schema_version": 1,
+  "batch": 7,
+  "category": "phones",
+  "description": "Седьмая партия: 50 более ранних моделей Samsung Galaxy. Неподтверждённые варианты накопителя помечены unverified; цены — игровые оценки.",
+  "devices": [
+    {
+      "id": "samsung-legacy-001",
+      "brand": "Samsung",
+      "model": "Galaxy S20 Ultra 5G",
+      "category": "phone",
+      "year": 2020,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 28000,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 128,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20S20%20Ultra%205G"
+      ]
+    },
+    {
+      "id": "samsung-legacy-002",
+      "brand": "Samsung",
+      "model": "Galaxy S20+ 5G",
+      "category": "phone",
+      "year": 2020,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 25000,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 128,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20S20%2B%205G"
+      ]
+    },
+    {
+      "id": "samsung-legacy-003",
+      "brand": "Samsung",
+      "model": "Galaxy S20 5G",
+      "category": "phone",
+      "year": 2020,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 22000,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 128,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20S20%205G"
+      ]
+    },
+    {
+      "id": "samsung-legacy-004",
+      "brand": "Samsung",
+      "model": "Galaxy S20 FE 5G",
+      "category": "phone",
+      "year": 2020,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 19000,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 128,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20S20%20FE%205G"
+      ]
+    },
+    {
+      "id": "samsung-legacy-005",
+      "brand": "Samsung",
+      "model": "Galaxy S10+",
+      "category": "phone",
+      "year": 2019,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 18000,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 128,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20S10%2B"
+      ]
+    },
+    {
+      "id": "samsung-legacy-006",
+      "brand": "Samsung",
+      "model": "Galaxy S10",
+      "category": "phone",
+      "year": 2019,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 16000,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 128,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20S10"
+      ]
+    },
+    {
+      "id": "samsung-legacy-007",
+      "brand": "Samsung",
+      "model": "Galaxy S10e",
+      "category": "phone",
+      "year": 2019,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 14000,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 128,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20S10e"
+      ]
+    },
+    {
+      "id": "samsung-legacy-008",
+      "brand": "Samsung",
+      "model": "Galaxy S10 Lite",
+      "category": "phone",
+      "year": 2020,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 15000,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 128,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20S10%20Lite"
+      ]
+    },
+    {
+      "id": "samsung-legacy-009",
+      "brand": "Samsung",
+      "model": "Galaxy S9+",
+      "category": "phone",
+      "year": 2018,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 64,
+          "market_price_rub": 11000,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 64,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20S9%2B"
+      ]
+    },
+    {
+      "id": "samsung-legacy-010",
+      "brand": "Samsung",
+      "model": "Galaxy S9",
+      "category": "phone",
+      "year": 2018,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 64,
+          "market_price_rub": 9500,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 64,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20S9"
+      ]
+    },
+    {
+      "id": "samsung-legacy-011",
+      "brand": "Samsung",
+      "model": "Galaxy S8+",
+      "category": "phone",
+      "year": 2017,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 64,
+          "market_price_rub": 8000,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 64,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20S8%2B"
+      ]
+    },
+    {
+      "id": "samsung-legacy-012",
+      "brand": "Samsung",
+      "model": "Galaxy S8",
+      "category": "phone",
+      "year": 2017,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 64,
+          "market_price_rub": 7000,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 64,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20S8"
+      ]
+    },
+    {
+      "id": "samsung-legacy-013",
+      "brand": "Samsung",
+      "model": "Galaxy S7 edge",
+      "category": "phone",
+      "year": 2016,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 32,
+          "market_price_rub": 5500,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 32,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20S7%20edge"
+      ]
+    },
+    {
+      "id": "samsung-legacy-014",
+      "brand": "Samsung",
+      "model": "Galaxy S7",
+      "category": "phone",
+      "year": 2016,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 32,
+          "market_price_rub": 5000,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 32,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20S7"
+      ]
+    },
+    {
+      "id": "samsung-legacy-015",
+      "brand": "Samsung",
+      "model": "Galaxy S6 edge+",
+      "category": "phone",
+      "year": 2015,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 32,
+          "market_price_rub": 4000,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 32,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20S6%20edge%2B"
+      ]
+    },
+    {
+      "id": "samsung-legacy-016",
+      "brand": "Samsung",
+      "model": "Galaxy S6 edge",
+      "category": "phone",
+      "year": 2015,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 32,
+          "market_price_rub": 3500,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 32,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20S6%20edge"
+      ]
+    },
+    {
+      "id": "samsung-legacy-017",
+      "brand": "Samsung",
+      "model": "Galaxy S6",
+      "category": "phone",
+      "year": 2015,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 32,
+          "market_price_rub": 3000,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 32,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20S6"
+      ]
+    },
+    {
+      "id": "samsung-legacy-018",
+      "brand": "Samsung",
+      "model": "Galaxy S5",
+      "category": "phone",
+      "year": 2014,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 16,
+          "market_price_rub": 2500,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 16,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20S5"
+      ]
+    },
+    {
+      "id": "samsung-legacy-019",
+      "brand": "Samsung",
+      "model": "Galaxy S4",
+      "category": "phone",
+      "year": 2013,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 16,
+          "market_price_rub": 2000,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 16,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20S4"
+      ]
+    },
+    {
+      "id": "samsung-legacy-020",
+      "brand": "Samsung",
+      "model": "Galaxy S3",
+      "category": "phone",
+      "year": 2012,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 16,
+          "market_price_rub": 1500,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 16,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20S3"
+      ]
+    },
+    {
+      "id": "samsung-legacy-021",
+      "brand": "Samsung",
+      "model": "Galaxy Note20 Ultra 5G",
+      "category": "phone",
+      "year": 2020,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 256,
+          "market_price_rub": 30000,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 256,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20Note20%20Ultra%205G"
+      ]
+    },
+    {
+      "id": "samsung-legacy-022",
+      "brand": "Samsung",
+      "model": "Galaxy Note20",
+      "category": "phone",
+      "year": 2020,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 24000,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 128,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20Note20"
+      ]
+    },
+    {
+      "id": "samsung-legacy-023",
+      "brand": "Samsung",
+      "model": "Galaxy Note10+",
+      "category": "phone",
+      "year": 2019,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 256,
+          "market_price_rub": 22000,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 256,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20Note10%2B"
+      ]
+    },
+    {
+      "id": "samsung-legacy-024",
+      "brand": "Samsung",
+      "model": "Galaxy Note10",
+      "category": "phone",
+      "year": 2019,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 256,
+          "market_price_rub": 19000,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 256,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20Note10"
+      ]
+    },
+    {
+      "id": "samsung-legacy-025",
+      "brand": "Samsung",
+      "model": "Galaxy Note10 Lite",
+      "category": "phone",
+      "year": 2020,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 15000,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 128,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20Note10%20Lite"
+      ]
+    },
+    {
+      "id": "samsung-legacy-026",
+      "brand": "Samsung",
+      "model": "Galaxy Note9",
+      "category": "phone",
+      "year": 2018,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 12000,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 128,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20Note9"
+      ]
+    },
+    {
+      "id": "samsung-legacy-027",
+      "brand": "Samsung",
+      "model": "Galaxy Note8",
+      "category": "phone",
+      "year": 2017,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 64,
+          "market_price_rub": 9000,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 64,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20Note8"
+      ]
+    },
+    {
+      "id": "samsung-legacy-028",
+      "brand": "Samsung",
+      "model": "Galaxy A72",
+      "category": "phone",
+      "year": 2021,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 14000,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 128,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20A72"
+      ]
+    },
+    {
+      "id": "samsung-legacy-029",
+      "brand": "Samsung",
+      "model": "Galaxy A71",
+      "category": "phone",
+      "year": 2019,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 13000,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 128,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20A71"
+      ]
+    },
+    {
+      "id": "samsung-legacy-030",
+      "brand": "Samsung",
+      "model": "Galaxy A70",
+      "category": "phone",
+      "year": 2019,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 11000,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 128,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20A70"
+      ]
+    },
+    {
+      "id": "samsung-legacy-031",
+      "brand": "Samsung",
+      "model": "Galaxy A51",
+      "category": "phone",
+      "year": 2019,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 10000,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 128,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20A51"
+      ]
+    },
+    {
+      "id": "samsung-legacy-032",
+      "brand": "Samsung",
+      "model": "Galaxy A50",
+      "category": "phone",
+      "year": 2019,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 64,
+          "market_price_rub": 8500,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 64,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20A50"
+      ]
+    },
+    {
+      "id": "samsung-legacy-033",
+      "brand": "Samsung",
+      "model": "Galaxy A42 5G",
+      "category": "phone",
+      "year": 2020,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 11000,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 128,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20A42%205G"
+      ]
+    },
+    {
+      "id": "samsung-legacy-034",
+      "brand": "Samsung",
+      "model": "Galaxy A41",
+      "category": "phone",
+      "year": 2020,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 64,
+          "market_price_rub": 8500,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 64,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20A41"
+      ]
+    },
+    {
+      "id": "samsung-legacy-035",
+      "brand": "Samsung",
+      "model": "Galaxy A40",
+      "category": "phone",
+      "year": 2019,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 64,
+          "market_price_rub": 7500,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 64,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20A40"
+      ]
+    },
+    {
+      "id": "samsung-legacy-036",
+      "brand": "Samsung",
+      "model": "Galaxy A32 5G",
+      "category": "phone",
+      "year": 2021,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 11000,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 128,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20A32%205G"
+      ]
+    },
+    {
+      "id": "samsung-legacy-037",
+      "brand": "Samsung",
+      "model": "Galaxy A32",
+      "category": "phone",
+      "year": 2021,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 10000,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 128,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20A32"
+      ]
+    },
+    {
+      "id": "samsung-legacy-038",
+      "brand": "Samsung",
+      "model": "Galaxy A31",
+      "category": "phone",
+      "year": 2020,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 9000,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 128,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20A31"
+      ]
+    },
+    {
+      "id": "samsung-legacy-039",
+      "brand": "Samsung",
+      "model": "Galaxy A30s",
+      "category": "phone",
+      "year": 2019,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 64,
+          "market_price_rub": 7000,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 64,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20A30s"
+      ]
+    },
+    {
+      "id": "samsung-legacy-040",
+      "brand": "Samsung",
+      "model": "Galaxy A30",
+      "category": "phone",
+      "year": 2019,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 64,
+          "market_price_rub": 6500,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 64,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20A30"
+      ]
+    },
+    {
+      "id": "samsung-legacy-041",
+      "brand": "Samsung",
+      "model": "Galaxy A22 5G",
+      "category": "phone",
+      "year": 2021,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 64,
+          "market_price_rub": 8500,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 64,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20A22%205G"
+      ]
+    },
+    {
+      "id": "samsung-legacy-042",
+      "brand": "Samsung",
+      "model": "Galaxy A21s",
+      "category": "phone",
+      "year": 2020,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 64,
+          "market_price_rub": 7000,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 64,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20A21s"
+      ]
+    },
+    {
+      "id": "samsung-legacy-043",
+      "brand": "Samsung",
+      "model": "Galaxy A20s",
+      "category": "phone",
+      "year": 2019,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 32,
+          "market_price_rub": 6000,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 32,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20A20s"
+      ]
+    },
+    {
+      "id": "samsung-legacy-044",
+      "brand": "Samsung",
+      "model": "Galaxy A20",
+      "category": "phone",
+      "year": 2019,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 32,
+          "market_price_rub": 5500,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 32,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20A20"
+      ]
+    },
+    {
+      "id": "samsung-legacy-045",
+      "brand": "Samsung",
+      "model": "Galaxy A12",
+      "category": "phone",
+      "year": 2020,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 64,
+          "market_price_rub": 6000,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 64,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20A12"
+      ]
+    },
+    {
+      "id": "samsung-legacy-046",
+      "brand": "Samsung",
+      "model": "Galaxy A11",
+      "category": "phone",
+      "year": 2020,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 32,
+          "market_price_rub": 5000,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 32,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20A11"
+      ]
+    },
+    {
+      "id": "samsung-legacy-047",
+      "brand": "Samsung",
+      "model": "Galaxy A10s",
+      "category": "phone",
+      "year": 2019,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 32,
+          "market_price_rub": 4500,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 32,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20A10s"
+      ]
+    },
+    {
+      "id": "samsung-legacy-048",
+      "brand": "Samsung",
+      "model": "Galaxy A10",
+      "category": "phone",
+      "year": 2019,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 32,
+          "market_price_rub": 4000,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 32,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20A10"
+      ]
+    },
+    {
+      "id": "samsung-legacy-049",
+      "brand": "Samsung",
+      "model": "Galaxy M51",
+      "category": "phone",
+      "year": 2020,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 13000,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 128,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20M51"
+      ]
+    },
+    {
+      "id": "samsung-legacy-050",
+      "brand": "Samsung",
+      "model": "Galaxy M31s",
+      "category": "phone",
+      "year": 2020,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 10000,
+          "storage_status": "unverified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 128,
+      "max_memory_status": "derived_from_configured_storage",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/results.php3?sQuickSearch=yes&sName=Samsung%20Galaxy%20M31s"
+      ]
+    }
+  ]
+}
