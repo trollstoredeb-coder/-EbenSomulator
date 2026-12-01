@@ -4,8 +4,9 @@
     "devices_part_01.json",
     "devices_part_02.json",
     "devices_part_03.json",
-    "devices_part_04.json"
+    "devices_part_04.json",
+    "devices_part_05.json"
   ],
-  "device_count": 200,
-  "completed_batches": 4
+  "device_count": 250,
+  "completed_batches": 5
 }
