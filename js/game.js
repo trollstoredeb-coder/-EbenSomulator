@@ -1,88 +1,50 @@
 
 const $=id=>document.getElementById(id),fmt=n=>'₽ '+Math.round(n).toLocaleString('ru-RU'),rand=(a,b)=>Math.floor(a+Math.random()*(b-a+1)),pick=a=>a[rand(0,a.length-1)];
-const models=['iPhone 17 Pro Max','iPhone 17 Pro','iPhone 17','iPhone Air','iPhone 16 Pro Max','iPhone 16 Pro','iPhone 16 Plus','iPhone 16','iPhone 16e','iPhone 15 Pro Max','iPhone 15 Pro','iPhone 15 Plus','iPhone 15','iPhone 14 Pro Max','iPhone 14 Pro','iPhone 14 Plus','iPhone 14','iPhone 13 Pro Max','iPhone 13 Pro','iPhone 13 mini','iPhone 13','iPhone 12 Pro Max','iPhone 12 Pro','iPhone 12 mini','iPhone 12','iPhone 11 Pro Max','iPhone 11 Pro','iPhone 11','iPhone SE 2022','iPhone SE 2020','Galaxy S26 Ultra','Galaxy S26+','Galaxy S26','Galaxy S25 Ultra','Galaxy S25+','Galaxy S25','Galaxy S25 Edge','Galaxy S24 Ultra','Galaxy S24+','Galaxy S24','Galaxy S23 Ultra','Galaxy S23+','Galaxy S23','Galaxy S22 Ultra','Galaxy S22','Galaxy S21 Ultra','Galaxy S21','Galaxy Z Fold7','Galaxy Z Flip7','Galaxy Z Fold6','Galaxy Z Flip6','Galaxy Z Fold5','Galaxy Z Flip5','Galaxy A56','Galaxy A55','Galaxy A54','Galaxy A35','Galaxy A25','Xiaomi 17 Ultra','Xiaomi 17 Pro Max','Xiaomi 17 Pro','Xiaomi 17','Xiaomi 15 Ultra','Xiaomi 15','Xiaomi 14 Ultra','Xiaomi 14','Xiaomi 13 Ultra','Xiaomi 13 Pro','Xiaomi 13','Redmi Note 14 Pro+','Redmi Note 14 Pro','Redmi Note 14','Redmi Note 13 Pro+','Redmi Note 13 Pro','Redmi Note 13','Redmi Note 12 Pro','Redmi Note 12','Redmi 14C','Redmi 13','POCO F7 Ultra','POCO F7 Pro','POCO F7','POCO F6','POCO X7 Pro','POCO X6 Pro','Google Pixel 10 Pro XL','Google Pixel 10 Pro','Google Pixel 10','Google Pixel 9 Pro XL','Google Pixel 9 Pro','Google Pixel 9','Google Pixel 8 Pro','Google Pixel 8','Google Pixel 7','OnePlus 15','OnePlus 13','OnePlus 13R','OnePlus 12','OnePlus 12R','Nothing Phone 3','Nothing Phone 3a Pro','Nothing Phone 2','Nothing Phone 2a','Motorola Edge 60 Pro','Motorola Edge 50 Ultra','Motorola Razr 60 Ultra','Honor Magic7 Pro','Honor Magic7','Honor 400 Pro','Huawei Pura 80 Ultra','Huawei Mate 70 Pro','vivo X200 Pro','OPPO Find X8 Pro','ASUS ROG Phone 9 Pro','Sony Xperia 1 VII'];
-const memories=[128,256,512,1024],brandOf=n=>n.split(' ')[0];
-function storageFor(m){
-const exact={
-'iPhone 17 Pro Max':[256,512,1024],'iPhone 17 Pro':[256,512,1024],'iPhone 17':[256,512],'iPhone Air':[256,512,1024],
-'iPhone 16 Pro Max':[256,512,1024],'iPhone 16 Pro':[128,256,512,1024],'iPhone 16 Plus':[128,256,512],'iPhone 16':[128,256,512],'iPhone 16e':[128,256,512],
-'iPhone 15 Pro Max':[256,512,1024],'iPhone 15 Pro':[128,256,512,1024],'iPhone 15 Plus':[128,256,512],'iPhone 15':[128,256,512],
-'iPhone 14 Pro Max':[128,256,512,1024],'iPhone 14 Pro':[128,256,512,1024],'iPhone 14 Plus':[128,256,512],'iPhone 14':[128,256,512],
-'iPhone 13 Pro Max':[128,256,512,1024],'iPhone 13 Pro':[128,256,512,1024],'iPhone 13 mini':[128,256,512],'iPhone 13':[128,256,512],
-'iPhone 12 Pro Max':[128,256,512],'iPhone 12 Pro':[128,256,512],'iPhone 12 mini':[64,128,256],'iPhone 12':[64,128,256],
-'iPhone 11 Pro Max':[64,256,512],'iPhone 11 Pro':[64,256,512],'iPhone 11':[64,128,256],'iPhone SE 2022':[64,128,256],'iPhone SE 2020':[64,128,256],
-'Galaxy S26 Ultra':[256,512,1024],'Galaxy S26+':[256,512],'Galaxy S26':[256,512],
-'Galaxy S25 Ultra':[256,512,1024],'Galaxy S25+':[256,512],'Galaxy S25':[128,256,512],'Galaxy S25 Edge':[256,512],
-'Galaxy S24 Ultra':[256,512,1024],'Galaxy S24+':[256,512],'Galaxy S24':[128,256,512],
-'Galaxy S23 Ultra':[256,512,1024],'Galaxy S23+':[256,512],'Galaxy S23':[128,256,512],
-'Galaxy S22 Ultra':[128,256,512,1024],'Galaxy S22':[128,256],'Galaxy S21 Ultra':[128,256,512],'Galaxy S21':[128,256],
-'Galaxy Z Fold7':[256,512,1024],'Galaxy Z Flip7':[256,512],'Galaxy Z Fold6':[256,512,1024],'Galaxy Z Flip6':[256,512],'Galaxy Z Fold5':[256,512,1024],'Galaxy Z Flip5':[256,512],
-'Galaxy A56':[128,256],'Galaxy A55':[128,256],'Galaxy A54':[128,256],'Galaxy A35':[128,256],'Galaxy A25':[128,256],
-'Xiaomi 17 Ultra':[512,1024],'Xiaomi 17 Pro Max':[512,1024],'Xiaomi 17 Pro':[256,512,1024],'Xiaomi 17':[256,512,1024],
-'Xiaomi 15 Ultra':[256,512,1024],'Xiaomi 15':[256,512,1024],'Xiaomi 14 Ultra':[256,512],'Xiaomi 14':[256,512],'Xiaomi 13 Ultra':[256,512,1024],'Xiaomi 13 Pro':[128,256,512],'Xiaomi 13':[128,256,512],
-'Redmi Note 14 Pro+':[256,512],'Redmi Note 14 Pro':[128,256,512],'Redmi Note 14':[128,256,512],'Redmi Note 13 Pro+':[256,512],'Redmi Note 13 Pro':[128,256,512],'Redmi Note 13':[128,256],'Redmi Note 12 Pro':[128,256],'Redmi Note 12':[128,256],'Redmi 14C':[128,256],'Redmi 13':[128,256],
-'POCO F7 Ultra':[256,512],'POCO F7 Pro':[256,512],'POCO F7':[256,512],'POCO F6':[256,512],'POCO X7 Pro':[256,512],'POCO X6 Pro':[256,512],
-'Google Pixel 10 Pro XL':[256,512,1024],'Google Pixel 10 Pro':[128,256,512,1024],'Google Pixel 10':[128,256,512],
-'Google Pixel 9 Pro XL':[128,256,512,1024],'Google Pixel 9 Pro':[128,256,512],'Google Pixel 9':[128,256,512],
-'Google Pixel 8 Pro':[128,256,512,1024],'Google Pixel 8':[128,256,512],'Google Pixel 7':[128,256,512],
-'OnePlus 15':[256,512],'OnePlus 13':[256,512,1024],'OnePlus 13R':[256,512],'OnePlus 12':[256,512,1024],'OnePlus 12R':[128,256,512],
-'Nothing Phone 3':[256,512],'Nothing Phone 3a Pro':[128,256],'Nothing Phone 2':[128,256,512],'Nothing Phone 2a':[128,256],
-'Motorola Edge 60 Pro':[256,512],'Motorola Edge 50 Ultra':[512,1024],'Motorola Razr 60 Ultra':[512,1024],
-'Honor Magic7 Pro':[512,1024],'Honor Magic7':[256,512],'Honor 400 Pro':[256,512],
-'Huawei Pura 80 Ultra':[512,1024],'Huawei Mate 70 Pro':[256,512,1024],
-'vivo X200 Pro':[256,512,1024],'OPPO Find X8 Pro':[256,512,1024],'ASUS ROG Phone 9 Pro':[512,1024],'Sony Xperia 1 VII':[256,512]
-};
-return exact[m]||[128,256];
+let models = [];
+let deviceRecords = [];
+const brandOf = name => name.split(" ")[0];
+function storageFor(model) {
+  const device = deviceRecords.find(item => item.model === model);
+  return device ? device.memory_configurations.map(config => config.storage_gb) : [];
 }
-function base(n){let s=n.toLowerCase();if(s.includes('iphone 17'))return 88000;if(s.includes('iphone 16'))return 70000;if(s.includes('iphone 15'))return 54000;if(s.includes('iphone 14'))return 41000;if(s.includes('iphone 13'))return 30000;if(s.includes('iphone'))return 19000;if(s.includes('s26'))return 85000;if(s.includes('s25'))return 62000;if(s.includes('s24'))return 47000;if(s.includes('s23'))return 35000;if(s.includes('s22'))return 26000;if(s.includes('xiaomi 17'))return 70000;if(s.includes('xiaomi 15'))return 50000;if(s.includes('xiaomi'))return 33000;if(s.includes('redmi note'))return 19000;if(s.includes('redmi'))return 12000;if(s.includes('poco'))return 23000;if(s.includes('pixel 10'))return 65000;if(s.includes('pixel 9'))return 48000;if(s.includes('pixel'))return 29000;if(s.includes('fold')||s.includes('ultra')||s.includes('magic'))return 60000;return 28000}
-const phoneCatalog=[];models.forEach((m,i)=>storageFor(m).forEach((g,j)=>phoneCatalog.push({name:m+' '+g+' ГБ',model:m,brand:brandOf(m),cat:'Телефоны',kind:'phone',base:Math.round(base(m)*([64,128,256,512,1024,2048].indexOf(g)>=0?[.68,.82,1,1.22,1.45,1.72][[64,128,256,512,1024,2048].indexOf(g)]:1)),id:'p'+i+'-'+g})));
+function base(model) {
+  const device = deviceRecords.find(item => item.model === model);
+  if (!device) return 0;
+  const prices = device.memory_configurations.map(config => config.market_price_rub).sort((a,b)=>a-b);
+  return prices[Math.floor(prices.length / 2)] || 0;
+}
+let phoneCatalog = [];
 const extras=[['Яндекс Станция Макс','Умные колонки',18000,'speaker'],['Яндекс Станция Миди','Умные колонки',9500,'speaker'],['Яндекс Станция Мини','Умные колонки',5500,'speaker'],['Apple HomePod 2','Умные колонки',22000,'speaker'],['HomePod mini','Умные колонки',8500,'speaker'],['Google Nest Audio','Умные колонки',9000,'speaker'],['Amazon Echo Dot','Умные колонки',4500,'speaker'],['SberBoom','Умные колонки',8500,'speaker'],['JBL Charge 6','Колонки',10500,'speaker'],['JBL Flip 7','Колонки',8500,'speaker'],['JBL Boombox 3','Колонки',27000,'speaker'],['Marshall Emberton III','Колонки',12500,'speaker'],['Sony ULT Field 7','Колонки',23000,'speaker'],['MacBook Air M3','Компьютеры',78000,'computer'],['MacBook Air M1','Компьютеры',45000,'computer'],['PlayStation 5 Slim','Консоли',42000,'console'],['Xbox Series X','Консоли',39000,'console'],['Nintendo Switch OLED','Консоли',22000,'console'],['iPad Air M2','Планшеты',52000,'tablet'],['iPad 10','Планшеты',26000,'tablet'],['AirPods Pro 2','Наушники',14000,'audio'],['Sony WH-1000XM5','Наушники',24000,'audio'],['Apple Watch Series 10','Часы',28000,'watch']];
-const catalog=[...phoneCatalog,...extras.map((x,i)=>({name:x[0],model:x[0],brand:brandOf(x[0]),cat:x[1],base:x[2],kind:x[3],id:'e'+i}))];
-const photoMap=[
-['iPhone 17 Pro','https://smartphone-awards.com/images/phones/iphone-17-pro.webp','https://smartphone-awards.com/phone/iphone-17-pro'],
-['iPhone 16e','https://smartphone-awards.com/images/phones/iphone-16e.webp','https://smartphone-awards.com/phone/iphone-16e'],
-['OnePlus 15','https://smartphone-awards.com/images/phones/oneplus-15.webp','https://smartphone-awards.com/phone/oneplus-15'],
-['Galaxy S25 Ultra','https://smartphone-awards.com/images/phones/samsung-galaxy-s25-ultra.svg','https://smartphone-awards.com/phone/samsung-galaxy-s25-ultra']
-];
-const fallbackPhoto='https://commons.wikimedia.org/wiki/Special:FilePath/Smartphone.png';
-const phoneImages=[
-['iPhone 17 Pro','iphone-17-pro-sm'],['iPhone 17','iphone-17-sm'],['iPhone Air','iphone-air-sm'],
-['iPhone 16e','iphone-16e-sm'],['iPhone 16 Pro','iphone-16-pro-sm'],['iPhone 16','iphone-16-sm'],
-['iPhone 15 Pro Max','iphone-15-pro-max-sm'],['iPhone 15 Pro','iphone-15-pro-sm'],['iPhone 15 Plus','iphone-15-plus-sm'],['iPhone 15','iphone-15-sm'],
-['iPhone 14 Pro Max','iphone-14-pro-max-sm'],['iPhone 14 Pro','iphone-14-pro-sm'],['iPhone 14 Plus','iphone-14-plus-sm'],['iPhone 14','iphone-14-sm'],
-['iPhone 13 Pro Max','iphone-13-pro-max-sm'],['iPhone 13 Pro','iphone-13-pro-sm'],['iPhone 13 mini','iphone-13-mini-sm'],
-['iPhone 12 Pro Max','iphone-12-pro-max-sm'],['iPhone 12 Pro','iphone-12-pro-sm'],['iPhone 12 mini','iphone-12-mini-sm'],
-['Galaxy S25 Ultra','samsung-galaxy-s25-ultra-sm'],['Galaxy S25 Edge','samsung-galaxy-s25-edge-sm'],['Galaxy S24 Ultra','samsung-galaxy-s24-ultra-sm'],['Galaxy S24+','samsung-galaxy-s24-plus-sm'],['Galaxy S24','samsung-galaxy-s24-sm'],['Galaxy S23 Ultra','samsung-galaxy-s23-ultra-sm'],['Galaxy S22 Ultra','samsung-galaxy-s22-ultra-sm'],['Galaxy S21 Ultra','samsung-galaxy-s21-ultra-sm'],['Galaxy S21 FE','samsung-galaxy-s21-fe-sm'],['Galaxy A54','samsung-galaxy-a54-sm'],['Galaxy Z Fold7','samsung-galaxy-z-fold-7-sm'],['Galaxy Z Flip7','samsung-galaxy-z-flip-7-sm'],['Galaxy Z Fold6','samsung-galaxy-z-fold-6-sm'],['Galaxy Z Fold5','samsung-galaxy-z-fold-5-sm'],
-['Google Pixel 9 Pro XL','google-pixel-9-pro-xl-sm'],['Google Pixel 9 Pro','google-pixel-9-pro-sm'],['Google Pixel 8 Pro','google-pixel-8-pro-sm'],['Google Pixel 8','google-pixel-8-sm'],['Google Pixel 8a','google-pixel-8a-sm'],['Google Pixel 7 Pro','google-pixel-7-pro-sm'],['Google Pixel 7','google-pixel-7-sm'],['Google Pixel 7a','google-pixel-7a-sm'],['Google Pixel 6','google-pixel-6-sm'],
-['Xiaomi 17 Pro Max','xiaomi-17-pro-max-sm'],['Xiaomi 17 Pro','xiaomi-17-pro-sm'],
-['OnePlus 15','oneplus-15-sm'],['OnePlus Open','oneplus-open-sm'],['Nothing Phone 2','nothing-phone-2-sm'],['Nothing Phone 2a','nothing-phone-2a-sm'],['Nothing Phone 1','nothing-phone-1-sm'],
-];
-const extraImages={
-
-
-
-'Apple HomePod 2':'https://commons.wikimedia.org/wiki/Special:FilePath/HomePod_2024.jpg',
-'HomePod mini':'https://commons.wikimedia.org/wiki/Special:FilePath/HomePod_mini.jpg',
-
-
-
-
-
-'JBL Boombox 3':'https://commons.wikimedia.org/wiki/Special:FilePath/JBL_Boombox3.jpg',
-
-
-'MacBook Air M3':'https://commons.wikimedia.org/wiki/Special:FilePath/Hardware_PXL_20240701_181416002_(53829190029).jpg',
-
-
-'Xbox Series X':'https://commons.wikimedia.org/wiki/Special:FilePath/Xbox_Series_X_(July_8,_2026).jpg',
-'Nintendo Switch OLED':'https://commons.wikimedia.org/wiki/Special:FilePath/Switch_OLED.jpg',
-'iPad Air M2':'https://commons.wikimedia.org/wiki/Special:FilePath/About_iPad_Air_11-inch_(M2).jpg',
-
-'AirPods Pro 2':'https://commons.wikimedia.org/wiki/Special:FilePath/AirPods_Pro_(2nd_generation).jpg',
-
-'Apple Watch Series 10':'https://commons.wikimedia.org/wiki/Special:FilePath/Apple_Watch_10.jpg'
-};
-function imageFor(x){if(x.kind!=='phone')return extraImages[x.name]||null;let p=phoneImages.find(([name])=>x.model===name||x.model.startsWith(name+' '));return p?'https://smartphone-awards.com/images/phones/'+p[1]+'.webp':null}
+let catalog=[...phoneCatalog,...extras.map((x,i)=>({name:x[0],model:x[0],brand:brandOf(x[0]),cat:x[1],base:x[2],kind:x[3],id:'e'+i}))];
+async function loadDeviceCatalog() {
+  const manifestResponse = await fetch("./data/devices.json");
+  if (!manifestResponse.ok) throw new Error("Не удалось загрузить индекс базы устройств");
+  const manifest = await manifestResponse.json();
+  const batches = await Promise.all(manifest.parts.map(async partName => {
+    const response = await fetch("./data/" + partName);
+    if (!response.ok) throw new Error("Не удалось загрузить партию " + partName);
+    return response.json();
+  }));
+  deviceRecords = batches.flatMap(batch => batch.devices);
+  models = deviceRecords.map(device => device.model);
+  phoneCatalog = deviceRecords.flatMap(device => device.memory_configurations.map((config, index) => ({
+    name: device.model + " " + config.storage_gb + " ГБ",
+    model: device.model,
+    brand: device.brand,
+    cat: "Телефоны",
+    kind: "phone",
+    base: config.market_price_rub,
+    storage_gb: config.storage_gb,
+    year: device.year,
+    database_id: device.id,
+    id: device.id + "-" + config.storage_gb
+  })));
+  catalog = [...phoneCatalog, ...extras.map((x,i)=>({name:x[0],model:x[0],brand:brandOf(x[0]),cat:x[1],base:x[2],kind:x[3],id:"e"+i}))];
+  makeMarket();
+  makeBuyers();
+  render();
+}
+function imageFor(x){ return null; }
 function phoneArt(x){let h=[...x.model].reduce((a,ch)=>a+ch.charCodeAt(0),0),colors=[['#d9e3ed','#7d8fa7'],['#e8d8ca','#a77f68'],['#d5d9d3','#778b7b'],['#d9d3eb','#8176a9'],['#252a33','#657080'],['#f0d7dc','#bd8291']][h%6],pro=/Pro|Ultra|Max|Fold/i.test(x.model);return '<svg viewBox="0 0 300 180" width="100%" height="100%" aria-label="'+x.model+'"><ellipse cx="150" cy="158" rx="105" ry="10" fill="#000" opacity=".08"/><g transform="translate(73 12) rotate(-10 48 78)"><rect width="96" height="154" rx="19" fill="#20232a"/><rect x="4" y="4" width="88" height="146" rx="16" fill="'+colors[0]+'"/><rect x="10" y="10" width="43" height="43" rx="12" fill="#20232a"/>'+(pro?'<circle cx="23" cy="23" r="8" fill="#111" stroke="#9ca3af" stroke-width="2"/><circle cx="42" cy="23" r="8" fill="#111" stroke="#9ca3af" stroke-width="2"/><circle cx="23" cy="42" r="8" fill="#111" stroke="#9ca3af" stroke-width="2"/>':'<circle cx="25" cy="27" r="9" fill="#111" stroke="#9ca3af" stroke-width="2"/><circle cx="43" cy="43" r="7" fill="#111" stroke="#9ca3af" stroke-width="2"/>')+'</g><g transform="translate(143 17) rotate(9 45 70)"><rect width="90" height="145" rx="19" fill="#20232a"/><rect x="4" y="4" width="82" height="137" rx="16" fill="'+colors[1]+'"/><rect x="36" y="8" width="18" height="5" rx="3" fill="#1d2430"/></g><text x="150" y="174" text-anchor="middle" font-size="9" fill="#727987" font-family="Arial">'+x.brand+'</text></svg>'}
 function categoryArt(x){let glyph={speaker:'<rect x="45" y="25" width="110" height="130" rx="22"/><circle cx="100" cy="90" r="35"/><circle cx="100" cy="90" r="12"/>',computer:'<rect x="25" y="28" width="150" height="100" rx="9"/><path d="M10 150h180l-15-17H25z"/>',console:'<path d="M30 50q0-18 20-18h120q20 0 20 18v85q0 18-20 18H50q-20 0-20-18z"/><circle cx="85" cy="95" r="18"/><circle cx="145" cy="95" r="18"/>',tablet:'<rect x="45" y="12" width="110" height="155" rx="16"/><circle cx="100" cy="154" r="3"/>',audio:'<path d="M35 85v-8a65 65 0 0 1 130 0v8M35 85v40q0 14 15 14h10V82H50q-15 0-15 15M165 85v40q0 14-15 14h-10V82h10q15 0 15 15"/>',watch:'<path d="M75 15h50l8 35v80l-8 35H75l-8-35V50z"/><rect x="55" y="48" width="90" height="84" rx="22"/><circle cx="100" cy="90" r="22"/>'};let d=glyph[x.kind]||glyph.speaker;return '<svg viewBox="0 0 200 180" width="100%" height="100%" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".75">'+d+'</svg>'}
 const defects=['Мелкие царапины','Царапины на дисплее','Скол рамки','Трещина задней крышки','Разбит экран','Выгорание дисплея','Потёртый корпус','Слабый динамик','Не работает микрофон','Проблема с камерой','Разъём зарядки работает нестабильно','Батарея изношена','Следы влаги','Нет коробки','Нет кабеля','После ремонта'];
@@ -96,7 +58,7 @@ function applyTheme(){document.body.dataset.theme=s.theme||'light'}
 function openSettings(){$('modal').innerHTML='<div class="head"><div><h2>Настройки оформления</h2><small>Выбери стиль интерфейса</small></div><button onclick="closeModal()">✕</button></div><div class="field"><label>Тема</label><select id="themePick" onchange="setTheme(this.value)"><option value="light">Apple Light — светлая</option><option value="dark">Midnight — тёмная</option><option value="lavender">Lavender — сиреневая</option><option value="mint">Mint — мятная</option></select></div><div class="detail"><b>Автосохранение</b><span>Прогресс и выбранная тема сохраняются в этом браузере автоматически.</span></div><div class="modalActions"><button class="primary" onclick="closeModal()">Готово</button></div>';showModal();$('themePick').value=s.theme||'light'}
 function setTheme(t){s.theme=t;applyTheme();save();toast('Тема изменена')}
 function save(){localStorage.setItem('perekup-apple-v3',JSON.stringify(s))}
-function newLot(p){let market=Math.round(p.base*(.88+Math.random()*.22)),ds=[...new Set(Array.from({length:rand(0,3)},()=>pick(defects)))],lock=Math.random()<.07?pick(locks.slice(1)):'Нет блокировок',seller=pick(sellerTypes);return{id:s.serial++,name:p.name,model:p.model,brand:p.brand,cat:p.cat,kind:p.kind,market,price:Math.round(market*(.68+Math.random()*.15)*(1-ds.length*.04)*(lock==='Нет блокировок'?1:.45)),condition:pick(['Как новый','Отличное','Хорошее','Есть следы использования']),defects:ds,lock,battery:rand(67,100),seller:{...seller,name:pick(sellerNames),patience:seller.patience,max:seller.patience,mood:rand(0,3)},inspected:false,age:0,history:[market],demand:rand(1,5),warranty:Math.random()<.2}}
+function newLot(p){let market=Math.round(p.base*(.88+Math.random()*.22)),ds=[...new Set(Array.from({length:rand(0,3)},()=>pick(defects)))],lock=Math.random()<.07?pick(locks.slice(1)):'Нет блокировок',seller=pick(sellerTypes);return{id:s.serial++,name:p.name,model:p.model,brand:p.brand,cat:p.cat,kind:p.kind,storage_gb:p.storage_gb||null,year:p.year||null,database_id:p.database_id||null,market,price:Math.round(market*(.68+Math.random()*.15)*(1-ds.length*.04)*(lock==='Нет блокировок'?1:.45)),condition:pick(['Как новый','Отличное','Хорошее','Есть следы использования']),defects:ds,lock,battery:rand(67,100),seller:{...seller,name:pick(sellerNames),patience:seller.patience,max:seller.patience,mood:rand(0,3)},inspected:false,age:0,history:[market],demand:rand(1,5),warranty:Math.random()<.2}}
 function makeMarket(){s.market=[];let pool=[...catalog].sort(()=>Math.random()-.5).slice(0,30);pool.forEach(p=>s.market.push(newLot(p)))}
 function makeBuyers(){s.buyers=[];for(let i=0;i<8;i++){let p=pick(catalog);s.buyers.push({id:s.serial++,name:pick(sellerNames),item:p.name,offer:Math.round(p.base*(.88+Math.random()*.18)),kind:p.kind})}}
 if(!s.market.length)makeMarket();if(!s.buyers.length)makeBuyers();
@@ -137,6 +99,11 @@ function showModal(){$('backdrop').classList.add('show')}function closeModal(){$
 $('backdrop').onclick=e=>{if(e.target===$('backdrop'))closeModal()};$('search').oninput=render;$('category').onchange=render;$('sort').onchange=render;$('next').onclick=nextDay;$('reset').onclick=()=>{if(confirm('Начать заново? Текущий прогресс будет сброшен.')){s=fresh();makeMarket();makeBuyers();switchTab('market');render()}};render();
 
 // Дополнительные переходы по плиткам категорий (без внешних запросов).
+loadDeviceCatalog().catch(error => {
+  console.error("Локальная база устройств не загрузилась:", error);
+  toast("Не удалось загрузить локальную базу. Запусти игру через локальный сервер.");
+});
+
 document.querySelectorAll("[data-category]").forEach(tile => {
   tile.addEventListener("click", () => {
     const category = document.getElementById("category");
