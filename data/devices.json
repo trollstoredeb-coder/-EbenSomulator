@@ -2,8 +2,9 @@
   "schema_version": 1,
   "parts": [
     "devices_part_01.json",
-    "devices_part_02.json"
+    "devices_part_02.json",
+    "devices_part_03.json"
   ],
-  "device_count": 100,
-  "completed_batches": 2
+  "device_count": 150,
+  "completed_batches": 3
 }
