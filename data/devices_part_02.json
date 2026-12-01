@@ -1,0 +1,1666 @@
+{
+  "schema_version": 1,
+  "batch": 2,
+  "category": "phones",
+  "description": "Вторая партия: 50 моделей Samsung Galaxy. Конфигурации накопителя и годы сверяются по страницам Samsung и GSMArena; игровые цены не являются рыночными котировками.",
+  "devices": [
+    {
+      "id": "samsung-galaxy-051",
+      "brand": "Samsung",
+      "model": "Galaxy S26 Ultra",
+      "category": "phone",
+      "year": 2026,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 256,
+          "market_price_rub": 129900,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 512,
+          "market_price_rub": 150100,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 1024,
+          "market_price_rub": 177000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 1024,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.samsung.com/us/support/answer/ANS10010342/"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-052",
+      "brand": "Samsung",
+      "model": "Galaxy S26+",
+      "category": "phone",
+      "year": 2026,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 256,
+          "market_price_rub": 107900,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 512,
+          "market_price_rub": 124600,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.samsung.com/us/support/answer/ANS10010342/"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-053",
+      "brand": "Samsung",
+      "model": "Galaxy S26",
+      "category": "phone",
+      "year": 2026,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 256,
+          "market_price_rub": 95100,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 512,
+          "market_price_rub": 109900,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.samsung.com/us/support/answer/ANS10010342/"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-054",
+      "brand": "Samsung",
+      "model": "Galaxy S26 FE",
+      "category": "phone",
+      "year": 2026,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 65000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 256,
+          "market_price_rub": 75400,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 256,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.samsung.com/us/support/answer/ANS10010342/"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-055",
+      "brand": "Samsung",
+      "model": "Galaxy Z Fold8 Ultra",
+      "category": "phone",
+      "year": 2026,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 256,
+          "market_price_rub": 168200,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 512,
+          "market_price_rub": 194300,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 1024,
+          "market_price_rub": 229100,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 1024,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.samsung.com/us/explore/mobile/buying-guide/introducing-the-latest-foldable-smartphones/"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-056",
+      "brand": "Samsung",
+      "model": "Galaxy Z Fold8",
+      "category": "phone",
+      "year": 2026,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 256,
+          "market_price_rub": 148500,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 512,
+          "market_price_rub": 171500,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 1024,
+          "market_price_rub": 202200,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 1024,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.samsung.com/us/explore/mobile/buying-guide/introducing-the-latest-foldable-smartphones/"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-057",
+      "brand": "Samsung",
+      "model": "Galaxy Z Flip8",
+      "category": "phone",
+      "year": 2026,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 256,
+          "market_price_rub": 112500,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 512,
+          "market_price_rub": 130000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.samsung.com/us/explore/mobile/buying-guide/introducing-the-latest-foldable-smartphones/"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-058",
+      "brand": "Samsung",
+      "model": "Galaxy A57 5G",
+      "category": "phone",
+      "year": 2026,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 39000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 256,
+          "market_price_rub": 45200,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 256,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.samsung.com/us/smartphones/galaxy-a-series/"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-059",
+      "brand": "Samsung",
+      "model": "Galaxy A37 5G",
+      "category": "phone",
+      "year": 2026,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 32000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 256,
+          "market_price_rub": 37100,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 256,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.samsung.com/us/smartphones/galaxy-a-series/"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-060",
+      "brand": "Samsung",
+      "model": "Galaxy A27 5G",
+      "category": "phone",
+      "year": 2026,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 25000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 256,
+          "market_price_rub": 29000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 256,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.samsung.com/us/smartphones/galaxy-a-series/"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-061",
+      "brand": "Samsung",
+      "model": "Galaxy A17 5G",
+      "category": "phone",
+      "year": 2026,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 19000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 128,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.samsung.com/us/smartphones/galaxy-a-series/"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-062",
+      "brand": "Samsung",
+      "model": "Galaxy S25 Ultra",
+      "category": "phone",
+      "year": 2025,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 256,
+          "market_price_rub": 109000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 512,
+          "market_price_rub": 126000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 1024,
+          "market_price_rub": 148500,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 1024,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.samsung.com/us/smartphones/galaxy-s25-ultra/specs/"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-063",
+      "brand": "Samsung",
+      "model": "Galaxy S25+",
+      "category": "phone",
+      "year": 2025,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 256,
+          "market_price_rub": 89300,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 512,
+          "market_price_rub": 103200,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.samsungmobilepress.com/media-assets/galaxy-s25?tab=specs"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-064",
+      "brand": "Samsung",
+      "model": "Galaxy S25",
+      "category": "phone",
+      "year": 2025,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 68000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 256,
+          "market_price_rub": 78900,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 512,
+          "market_price_rub": 91100,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.samsungmobilepress.com/media-assets/galaxy-s25?tab=specs"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-065",
+      "brand": "Samsung",
+      "model": "Galaxy S25 Edge",
+      "category": "phone",
+      "year": 2025,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 256,
+          "market_price_rub": 91600,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 512,
+          "market_price_rub": 105900,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.samsung.com/us/smartphones/galaxy-s25-edge/specs/"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-066",
+      "brand": "Samsung",
+      "model": "Galaxy S25 FE",
+      "category": "phone",
+      "year": 2025,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 57000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 256,
+          "market_price_rub": 66100,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 512,
+          "market_price_rub": 76400,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://images.samsung.com/is/content/samsung/assets/de/offer/ai-doppelpack/TNBs_AI-Power-im-Doppelpack_10102025.pdf"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-067",
+      "brand": "Samsung",
+      "model": "Galaxy Z Fold7",
+      "category": "phone",
+      "year": 2025,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 256,
+          "market_price_rub": 129900,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 512,
+          "market_price_rub": 150100,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 1024,
+          "market_price_rub": 177000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 1024,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.samsung.com/us/support/answer/ANS10006876/"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-068",
+      "brand": "Samsung",
+      "model": "Galaxy Z Flip7",
+      "category": "phone",
+      "year": 2025,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 256,
+          "market_price_rub": 94000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 512,
+          "market_price_rub": 108500,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.samsung.com/us/support/answer/ANS10006876/"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-069",
+      "brand": "Samsung",
+      "model": "Galaxy Z Flip7 FE",
+      "category": "phone",
+      "year": 2025,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 65000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 256,
+          "market_price_rub": 75400,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 256,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.samsung.com/us/support/answer/ANS10006876/"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-070",
+      "brand": "Samsung",
+      "model": "Galaxy A56 5G",
+      "category": "phone",
+      "year": 2025,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 34000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 256,
+          "market_price_rub": 39400,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 256,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/samsung_galaxy_a56-13603.php"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-071",
+      "brand": "Samsung",
+      "model": "Galaxy A36 5G",
+      "category": "phone",
+      "year": 2025,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 27000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 256,
+          "market_price_rub": 31300,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 256,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/samsung_galaxy_a36-13602.php"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-072",
+      "brand": "Samsung",
+      "model": "Galaxy A26 5G",
+      "category": "phone",
+      "year": 2025,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 23000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 256,
+          "market_price_rub": 26700,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 256,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/samsung_galaxy_a26-13601.php"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-073",
+      "brand": "Samsung",
+      "model": "Galaxy S24 Ultra",
+      "category": "phone",
+      "year": 2024,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 256,
+          "market_price_rub": 91600,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 512,
+          "market_price_rub": 105900,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 1024,
+          "market_price_rub": 124800,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 1024,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/samsung_galaxy_s24_ultra-12771.php"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-074",
+      "brand": "Samsung",
+      "model": "Galaxy S24+",
+      "category": "phone",
+      "year": 2024,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 256,
+          "market_price_rub": 73100,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 512,
+          "market_price_rub": 84400,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/samsung_galaxy_s24+-12773.php"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-075",
+      "brand": "Samsung",
+      "model": "Galaxy S24",
+      "category": "phone",
+      "year": 2024,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 56000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 256,
+          "market_price_rub": 65000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 512,
+          "market_price_rub": 75000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/samsung_galaxy_s24-12773.php"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-076",
+      "brand": "Samsung",
+      "model": "Galaxy Z Fold6",
+      "category": "phone",
+      "year": 2024,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 256,
+          "market_price_rub": 110200,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 512,
+          "market_price_rub": 127300,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 1024,
+          "market_price_rub": 150100,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 1024,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.samsung.com/us/support/answer/ANS10003457/"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-077",
+      "brand": "Samsung",
+      "model": "Galaxy Z Flip6",
+      "category": "phone",
+      "year": 2024,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 256,
+          "market_price_rub": 80000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 512,
+          "market_price_rub": 92500,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.samsung.com/us/support/answer/ANS10003457/"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-078",
+      "brand": "Samsung",
+      "model": "Galaxy A55 5G",
+      "category": "phone",
+      "year": 2024,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 28000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 256,
+          "market_price_rub": 32500,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 256,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/samsung_galaxy_a55-12824.php"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-079",
+      "brand": "Samsung",
+      "model": "Galaxy A35 5G",
+      "category": "phone",
+      "year": 2024,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 22000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 256,
+          "market_price_rub": 25500,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 256,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/samsung_galaxy_a35-12705.php"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-080",
+      "brand": "Samsung",
+      "model": "Galaxy A25 5G",
+      "category": "phone",
+      "year": 2023,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 18000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 256,
+          "market_price_rub": 20900,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 256,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/samsung_galaxy_a25-12555.php"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-081",
+      "brand": "Samsung",
+      "model": "Galaxy S23 Ultra",
+      "category": "phone",
+      "year": 2023,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 256,
+          "market_price_rub": 74200,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 512,
+          "market_price_rub": 85800,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 1024,
+          "market_price_rub": 101100,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 1024,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/samsung_galaxy_s23_ultra-12024.php"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-082",
+      "brand": "Samsung",
+      "model": "Galaxy S23+",
+      "category": "phone",
+      "year": 2023,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 256,
+          "market_price_rub": 55700,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 512,
+          "market_price_rub": 64300,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/samsung_galaxy_s23+-12083.php"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-083",
+      "brand": "Samsung",
+      "model": "Galaxy S23",
+      "category": "phone",
+      "year": 2023,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 42000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 256,
+          "market_price_rub": 48700,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 512,
+          "market_price_rub": 56300,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/samsung_galaxy_s23-12082.php"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-084",
+      "brand": "Samsung",
+      "model": "Galaxy Z Fold5",
+      "category": "phone",
+      "year": 2023,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 256,
+          "market_price_rub": 91600,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 512,
+          "market_price_rub": 105900,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 1024,
+          "market_price_rub": 124800,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 1024,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/samsung_galaxy_z_fold5-12418.php"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-085",
+      "brand": "Samsung",
+      "model": "Galaxy Z Flip5",
+      "category": "phone",
+      "year": 2023,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 256,
+          "market_price_rub": 63800,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 512,
+          "market_price_rub": 73700,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/samsung_galaxy_z_flip5-12252.php"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-086",
+      "brand": "Samsung",
+      "model": "Galaxy A54 5G",
+      "category": "phone",
+      "year": 2023,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 21000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 256,
+          "market_price_rub": 24400,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 256,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/samsung_galaxy_a54-12070.php"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-087",
+      "brand": "Samsung",
+      "model": "Galaxy A34 5G",
+      "category": "phone",
+      "year": 2023,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 17000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 256,
+          "market_price_rub": 19700,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 256,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/samsung_galaxy_a34-12074.php"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-088",
+      "brand": "Samsung",
+      "model": "Galaxy A14",
+      "category": "phone",
+      "year": 2023,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 64,
+          "market_price_rub": 9000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 128,
+          "market_price_rub": 11000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 128,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/samsung_galaxy_a14-12151.php"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-089",
+      "brand": "Samsung",
+      "model": "Galaxy A14 5G",
+      "category": "phone",
+      "year": 2023,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 64,
+          "market_price_rub": 9800,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 128,
+          "market_price_rub": 12000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 128,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/samsung_galaxy_a14_5g-12004.php"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-090",
+      "brand": "Samsung",
+      "model": "Galaxy A15",
+      "category": "phone",
+      "year": 2023,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 14000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 256,
+          "market_price_rub": 16200,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 256,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/samsung_galaxy_a15-12637.php"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-091",
+      "brand": "Samsung",
+      "model": "Galaxy S22 Ultra",
+      "category": "phone",
+      "year": 2022,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 54000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 256,
+          "market_price_rub": 62600,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 512,
+          "market_price_rub": 72400,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 1024,
+          "market_price_rub": 85300,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 1024,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/samsung_galaxy_s22_ultra_5g-11251.php"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-092",
+      "brand": "Samsung",
+      "model": "Galaxy S22+",
+      "category": "phone",
+      "year": 2022,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 39000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 256,
+          "market_price_rub": 45200,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 256,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/samsung_galaxy_s22+_5g-11252.php"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-093",
+      "brand": "Samsung",
+      "model": "Galaxy S22",
+      "category": "phone",
+      "year": 2022,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 34000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 256,
+          "market_price_rub": 39400,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 256,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/samsung_galaxy_s22_5g-11253.php"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-094",
+      "brand": "Samsung",
+      "model": "Galaxy Z Fold4",
+      "category": "phone",
+      "year": 2022,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 256,
+          "market_price_rub": 71900,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 512,
+          "market_price_rub": 83100,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 1024,
+          "market_price_rub": 98000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 1024,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/samsung_galaxy_z_fold4-11737.php"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-095",
+      "brand": "Samsung",
+      "model": "Galaxy Z Flip4",
+      "category": "phone",
+      "year": 2022,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 39000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 256,
+          "market_price_rub": 45200,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 512,
+          "market_price_rub": 52300,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/samsung_galaxy_z_flip4-11538.php"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-096",
+      "brand": "Samsung",
+      "model": "Galaxy A53 5G",
+      "category": "phone",
+      "year": 2022,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 17000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 256,
+          "market_price_rub": 19700,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 256,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/samsung_galaxy_a53_5g-11268.php"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-097",
+      "brand": "Samsung",
+      "model": "Galaxy A33 5G",
+      "category": "phone",
+      "year": 2022,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 14000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 256,
+          "market_price_rub": 16200,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 256,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/samsung_galaxy_a33_5g-11255.php"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-098",
+      "brand": "Samsung",
+      "model": "Galaxy A13",
+      "category": "phone",
+      "year": 2022,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 32,
+          "market_price_rub": 6100,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 64,
+          "market_price_rub": 7400,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 128,
+          "market_price_rub": 9000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 128,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/samsung_galaxy_a13-11402.php"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-099",
+      "brand": "Samsung",
+      "model": "Galaxy S21 Ultra 5G",
+      "category": "phone",
+      "year": 2021,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 42000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 256,
+          "market_price_rub": 48700,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 512,
+          "market_price_rub": 56300,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 512,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/samsung_galaxy_s21_ultra_5g-10596.php"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-100",
+      "brand": "Samsung",
+      "model": "Galaxy S21 5G",
+      "category": "phone",
+      "year": 2021,
+      "year_status": "verified",
+      "memory_configurations": [
+        {
+          "storage_gb": 128,
+          "market_price_rub": 28000,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        },
+        {
+          "storage_gb": 256,
+          "market_price_rub": 32500,
+          "storage_status": "verified",
+          "price_status": "game_estimate_not_live_market_quote"
+        }
+      ],
+      "max_memory_gb": 256,
+      "max_memory_status": "derived_from_verified_configurations",
+      "colors": [],
+      "colors_status": "unverified",
+      "battery_capacity_mah": null,
+      "battery_capacity_status": "unverified",
+      "source_urls": [
+        "https://www.gsmarena.com/samsung_galaxy_s21_5g-10626.php"
+      ]
+    }
+  ]
+}
