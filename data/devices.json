@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "parts": [
+    "devices_part_01.json"
+  ],
+  "device_count": 50,
+  "completed_batches": 1
+}
