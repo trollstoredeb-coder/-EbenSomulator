@@ -40,7 +40,7 @@
         {
           "storage_gb": 512,
           "market_price_rub": 113900,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         }
       ],
@@ -65,7 +65,7 @@
         {
           "storage_gb": 256,
           "market_price_rub": 80000,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         }
       ],
@@ -90,7 +90,7 @@
         {
           "storage_gb": 512,
           "market_price_rub": 105900,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         }
       ],
@@ -115,7 +115,7 @@
         {
           "storage_gb": 256,
           "market_price_rub": 75400,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         }
       ],
@@ -140,7 +140,7 @@
         {
           "storage_gb": 512,
           "market_price_rub": 160800,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         }
       ],
@@ -165,7 +165,7 @@
         {
           "storage_gb": 1024,
           "market_price_rub": 395000,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         }
       ],
@@ -190,7 +190,7 @@
         {
           "storage_gb": 512,
           "market_price_rub": 127300,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         }
       ],
@@ -215,7 +215,7 @@
         {
           "storage_gb": 512,
           "market_price_rub": 99200,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         }
       ],
@@ -240,7 +240,7 @@
         {
           "storage_gb": 512,
           "market_price_rub": 56300,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         }
       ],
@@ -265,7 +265,7 @@
         {
           "storage_gb": 512,
           "market_price_rub": 123300,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         }
       ],
@@ -315,7 +315,7 @@
         {
           "storage_gb": 512,
           "market_price_rub": 88400,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         }
       ],
@@ -340,7 +340,7 @@
         {
           "storage_gb": 512,
           "market_price_rub": 180900,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         }
       ],
@@ -365,7 +365,7 @@
         {
           "storage_gb": 512,
           "market_price_rub": 147400,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         }
       ],
@@ -390,7 +390,7 @@
         {
           "storage_gb": 512,
           "market_price_rub": 87100,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         }
       ],
@@ -415,7 +415,7 @@
         {
           "storage_gb": 512,
           "market_price_rub": 65700,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         }
       ],
@@ -440,7 +440,7 @@
         {
           "storage_gb": 256,
           "market_price_rub": 41800,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         }
       ],
@@ -465,7 +465,7 @@
         {
           "storage_gb": 512,
           "market_price_rub": 54900,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         }
       ],
@@ -490,7 +490,7 @@
         {
           "storage_gb": 256,
           "market_price_rub": 34800,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         }
       ],
@@ -515,7 +515,7 @@
         {
           "storage_gb": 512,
           "market_price_rub": 119300,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         }
       ],
@@ -540,7 +540,7 @@
         {
           "storage_gb": 256,
           "market_price_rub": 80000,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         }
       ],
@@ -590,13 +590,13 @@
         {
           "storage_gb": 256,
           "market_price_rub": 68400,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         },
         {
           "storage_gb": 512,
           "market_price_rub": 79100,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         }
       ],
@@ -621,7 +621,7 @@
         {
           "storage_gb": 512,
           "market_price_rub": 65700,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         }
       ],
@@ -646,7 +646,7 @@
         {
           "storage_gb": 256,
           "market_price_rub": 45200,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         }
       ],
@@ -671,7 +671,7 @@
         {
           "storage_gb": 512,
           "market_price_rub": 59000,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         }
       ],
@@ -696,7 +696,7 @@
         {
           "storage_gb": 256,
           "market_price_rub": 40600,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         }
       ],
@@ -721,7 +721,7 @@
         {
           "storage_gb": 512,
           "market_price_rub": 48200,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         }
       ],
@@ -746,7 +746,7 @@
         {
           "storage_gb": 256,
           "market_price_rub": 33600,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         }
       ],
@@ -771,7 +771,7 @@
         {
           "storage_gb": 512,
           "market_price_rub": 113900,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         }
       ],
@@ -796,7 +796,7 @@
         {
           "storage_gb": 256,
           "market_price_rub": 78900,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         }
       ],
@@ -877,7 +877,7 @@
         {
           "storage_gb": 512,
           "market_price_rub": 87100,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         }
       ],
@@ -902,7 +902,7 @@
         {
           "storage_gb": 256,
           "market_price_rub": 60300,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         }
       ],
@@ -927,7 +927,7 @@
         {
           "storage_gb": 512,
           "market_price_rub": 52300,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         }
       ],
@@ -952,7 +952,7 @@
         {
           "storage_gb": 512,
           "market_price_rub": 56300,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         }
       ],
@@ -977,7 +977,7 @@
         {
           "storage_gb": 256,
           "market_price_rub": 38300,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         }
       ],
@@ -1002,7 +1002,7 @@
         {
           "storage_gb": 256,
           "market_price_rub": 27800,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         }
       ],
@@ -1027,7 +1027,7 @@
         {
           "storage_gb": 512,
           "market_price_rub": 99200,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         }
       ],
@@ -1083,7 +1083,7 @@
         {
           "storage_gb": 512,
           "market_price_rub": 72400,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         }
       ],
@@ -1108,13 +1108,13 @@
         {
           "storage_gb": 256,
           "market_price_rub": 54500,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         },
         {
           "storage_gb": 512,
           "market_price_rub": 63000,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         }
       ],
@@ -1139,7 +1139,7 @@
         {
           "storage_gb": 256,
           "market_price_rub": 40600,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         }
       ],
@@ -1164,7 +1164,7 @@
         {
           "storage_gb": 512,
           "market_price_rub": 52300,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         }
       ],
@@ -1189,7 +1189,7 @@
         {
           "storage_gb": 256,
           "market_price_rub": 34800,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         }
       ],
@@ -1214,7 +1214,7 @@
         {
           "storage_gb": 512,
           "market_price_rub": 46900,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         }
       ],
@@ -1239,7 +1239,7 @@
         {
           "storage_gb": 256,
           "market_price_rub": 32500,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         }
       ],
@@ -1264,7 +1264,7 @@
         {
           "storage_gb": 256,
           "market_price_rub": 31300,
-          "storage_status": "verified",
+          "storage_status": "unverified",
           "price_status": "game_estimate_not_live_market_quote"
         }
       ],
