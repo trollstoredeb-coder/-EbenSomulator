@@ -42,8 +42,8 @@ async function loadDeviceCatalog() {
     id: device.id + "-" + config.storage_gb
   })));
   catalog = [...phoneCatalog, ...extras.map((x,i)=>({name:x[0],model:x[0],brand:brandOf(x[0]),cat:x[1],base:x[2],kind:x[3],id:"e"+i}))];
-  makeMarket();
-  makeBuyers();
+  if (!s.market.length) makeMarket();
+  if (!s.buyers.length) makeBuyers();
   render();
 }
 function imageFor(x){ return null; }
@@ -64,7 +64,6 @@ function save(){localStorage.setItem('perekup-apple-v3',JSON.stringify(s))}
 function newLot(p){let market=Math.round(p.base*(.88+Math.random()*.22)),ds=[...new Set(Array.from({length:rand(0,3)},()=>pick(defects)))],lock=Math.random()<.07?pick(locks.slice(1)):'Нет блокировок',seller=pick(sellerTypes),margin=s.difficulty==='easy'?.61:s.difficulty==='hard'?.75:.68;return{id:s.serial++,name:p.name,model:p.model,brand:p.brand,cat:p.cat,kind:p.kind,storage_gb:p.storage_gb||null,year:p.year||null,database_id:p.database_id||null,market,price:Math.round(market*(margin+Math.random()*.15)*(1-ds.length*.04)*(lock==='Нет блокировок'?1:.45)),condition:pick(['Как новый','Отличное','Хорошее','Есть следы использования']),defects:ds,lock,battery:rand(67,100),seller:{...seller,name:pick(sellerNames),patience:seller.patience,max:seller.patience,mood:rand(0,3)},inspected:false,age:0,history:[market],demand:rand(1,5),warranty:Math.random()<.2}}
 function makeMarket(){s.market=[];let pool=[...catalog].sort(()=>Math.random()-.5).slice(0,30);pool.forEach(p=>s.market.push(newLot(p)))}
 function makeBuyers(){s.buyers=[];for(let i=0;i<8;i++){let p=pick(catalog);s.buyers.push({id:s.serial++,name:pick(sellerNames),item:p.name,offer:Math.round(p.base*(.88+Math.random()*.18)),kind:p.kind})}}
-if(!s.market.length)makeMarket();if(!s.buyers.length)makeBuyers();
 function toast(t){$('toast').textContent=t;$('toast').classList.add('show');setTimeout(()=>$('toast').classList.remove('show'),2100)}
 function log(t){s.log.unshift('День '+s.day+' · '+t);s.log=s.log.slice(0,24)}
 function xp(n){s.xp+=n;while(s.xp>=s.level*100){s.xp-=s.level*100;s.level++;s.cash+=4000;toast('Уровень повышен · бонус '+fmt(4000))}}
