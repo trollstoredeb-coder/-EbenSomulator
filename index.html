@@ -69,7 +69,7 @@ const photoMap=[
 ];
 const fallbackPhoto='https://commons.wikimedia.org/wiki/Special:FilePath/Smartphone.png';
 const phoneImages=[
-['iPhone 17 Pro Max','iphone-17-pro-sm'],['iPhone 17 Pro','iphone-17-pro-sm'],['iPhone 17','iphone-17-sm'],['iPhone Air','iphone-air-sm'],
+['iPhone 17 Pro','iphone-17-pro-sm'],['iPhone 17','iphone-17-sm'],['iPhone Air','iphone-air-sm'],
 ['iPhone 16e','iphone-16e-sm'],['iPhone 16 Pro','iphone-16-pro-sm'],['iPhone 16','iphone-16-sm'],
 ['iPhone 15 Pro Max','iphone-15-pro-max-sm'],['iPhone 15 Pro','iphone-15-pro-sm'],['iPhone 15 Plus','iphone-15-plus-sm'],['iPhone 15','iphone-15-sm'],
 ['iPhone 14 Pro Max','iphone-14-pro-max-sm'],['iPhone 14 Pro','iphone-14-pro-sm'],['iPhone 14 Plus','iphone-14-plus-sm'],['iPhone 14','iphone-14-sm'],
@@ -78,31 +78,31 @@ const phoneImages=[
 ['Galaxy S25 Ultra','samsung-galaxy-s25-ultra-sm'],['Galaxy S25 Edge','samsung-galaxy-s25-edge-sm'],['Galaxy S24 Ultra','samsung-galaxy-s24-ultra-sm'],['Galaxy S24+','samsung-galaxy-s24-plus-sm'],['Galaxy S24','samsung-galaxy-s24-sm'],['Galaxy S23 Ultra','samsung-galaxy-s23-ultra-sm'],['Galaxy S22 Ultra','samsung-galaxy-s22-ultra-sm'],['Galaxy S21 Ultra','samsung-galaxy-s21-ultra-sm'],['Galaxy S21 FE','samsung-galaxy-s21-fe-sm'],['Galaxy A54','samsung-galaxy-a54-sm'],['Galaxy Z Fold7','samsung-galaxy-z-fold-7-sm'],['Galaxy Z Flip7','samsung-galaxy-z-flip-7-sm'],['Galaxy Z Fold6','samsung-galaxy-z-fold-6-sm'],['Galaxy Z Fold5','samsung-galaxy-z-fold-5-sm'],
 ['Google Pixel 9 Pro XL','google-pixel-9-pro-xl-sm'],['Google Pixel 9 Pro','google-pixel-9-pro-sm'],['Google Pixel 8 Pro','google-pixel-8-pro-sm'],['Google Pixel 8','google-pixel-8-sm'],['Google Pixel 8a','google-pixel-8a-sm'],['Google Pixel 7 Pro','google-pixel-7-pro-sm'],['Google Pixel 7','google-pixel-7-sm'],['Google Pixel 7a','google-pixel-7a-sm'],['Google Pixel 6','google-pixel-6-sm'],
 ['Xiaomi 17 Pro Max','xiaomi-17-pro-max-sm'],['Xiaomi 17 Pro','xiaomi-17-pro-sm'],
-['OnePlus 15','oneplus-15-sm'],['OnePlus Open','oneplus-open-sm'],['Nothing Phone 3','nothing-phone-2-sm'],['Nothing Phone 2','nothing-phone-2-sm'],['Nothing Phone 2a','nothing-phone-2a-sm'],['Nothing Phone 1','nothing-phone-1-sm'],['ASUS ROG Phone 9 Pro','asus-rog-phone-6-sm']
+['OnePlus 15','oneplus-15-sm'],['OnePlus Open','oneplus-open-sm'],['Nothing Phone 2','nothing-phone-2-sm'],['Nothing Phone 2a','nothing-phone-2a-sm'],['Nothing Phone 1','nothing-phone-1-sm'],
 ];
 const extraImages={
-'Яндекс Станция Макс':'https://commons.wikimedia.org/wiki/Special:FilePath/HomePod_2024.jpg',
-'Яндекс Станция Миди':'https://commons.wikimedia.org/wiki/Special:FilePath/HomePod_2024.jpg',
-'Яндекс Станция Мини':'https://commons.wikimedia.org/wiki/Special:FilePath/HomePod_mini.jpg',
+
+
+
 'Apple HomePod 2':'https://commons.wikimedia.org/wiki/Special:FilePath/HomePod_2024.jpg',
 'HomePod mini':'https://commons.wikimedia.org/wiki/Special:FilePath/HomePod_mini.jpg',
-'Google Nest Audio':'https://commons.wikimedia.org/wiki/Special:FilePath/An_Apple_HomePod_speaker.png',
-'Amazon Echo Dot':'https://commons.wikimedia.org/wiki/Special:FilePath/An_Apple_HomePod_speaker.png',
-'SberBoom':'https://commons.wikimedia.org/wiki/Special:FilePath/An_Apple_HomePod_speaker.png',
-'JBL Charge 6':'https://commons.wikimedia.org/wiki/Special:FilePath/JBL_Boombox3.jpg',
-'JBL Flip 7':'https://commons.wikimedia.org/wiki/Special:FilePath/JBL_GO4_Speaker.jpg',
+
+
+
+
+
 'JBL Boombox 3':'https://commons.wikimedia.org/wiki/Special:FilePath/JBL_Boombox3.jpg',
-'Marshall Emberton III':'https://commons.wikimedia.org/wiki/Special:FilePath/JBL_Pulse_5_Portable_Bluetooth_Speaker.jpg',
-'Sony ULT Field 7':'https://commons.wikimedia.org/wiki/Special:FilePath/JBL_Boombox3.jpg',
+
+
 'MacBook Air M3':'https://commons.wikimedia.org/wiki/Special:FilePath/Hardware_PXL_20240701_181416002_(53829190029).jpg',
-'MacBook Air M1':'https://commons.wikimedia.org/wiki/Special:FilePath/MacBook_Air.jpg',
-'PlayStation 5 Slim':'https://commons.wikimedia.org/wiki/Special:FilePath/Playstation_5.jpg',
+
+
 'Xbox Series X':'https://commons.wikimedia.org/wiki/Special:FilePath/Xbox_Series_X_(July_8,_2026).jpg',
 'Nintendo Switch OLED':'https://commons.wikimedia.org/wiki/Special:FilePath/Switch_OLED.jpg',
 'iPad Air M2':'https://commons.wikimedia.org/wiki/Special:FilePath/About_iPad_Air_11-inch_(M2).jpg',
-'iPad 10':'https://commons.wikimedia.org/wiki/Special:FilePath/About_iPad_Air_11-inch_(M2).jpg',
+
 'AirPods Pro 2':'https://commons.wikimedia.org/wiki/Special:FilePath/AirPods_Pro_(2nd_generation).jpg',
-'Sony WH-1000XM5':'https://commons.wikimedia.org/wiki/Special:FilePath/AirPods_4_and_AirPods_Pro_2.jpg',
+
 'Apple Watch Series 10':'https://commons.wikimedia.org/wiki/Special:FilePath/Apple_Watch_10.jpg'
 };
 function imageFor(x){if(x.kind!=='phone')return extraImages[x.name]||null;let p=phoneImages.find(([name])=>x.model===name||x.model.startsWith(name+' '));return p?'https://smartphone-awards.com/images/phones/'+p[1]+'.webp':null}
@@ -135,7 +135,7 @@ else if(tab==='tasks'){$('title').textContent='Задания и достиже�
 else{$('title').textContent='Развитие магазина';$('count').textContent='Улучшения';html='<div class="item"><h4>Витрина магазина</h4><p class="meta">Каждое улучшение добавляет больше лотов на рынок и повышает шанс встретить хорошего продавца.</p><div class="price">'+fmt(12000+s.upgrades*8000)+'</div><button class="primary" onclick="upgrade()">Улучшить магазин</button></div><div class="item"><h4>Запас аксессуаров</h4><p class="meta">Покупай комплектом: чехол, кабель и коробка помогают продавать устройства дороже.</p><div class="price">Аксессуаров: '+s.accessories+'</div><button onclick="buyAccessories()">Пополнить запас · ₽ 2 000</button></div>'}
 $('goods').innerHTML=html||'<div class="empty">Пока здесь пусто. Перейди на рынок или дождись следующего дня.</div>';
 $('compareBar').innerHTML=s.compare.length?'<div class="compareBar"><span>Сравнение: '+s.compare.length+' товара</span><button onclick="compareItems()">Сравнить</button><button onclick="s.compare=[];render()">Очистить</button></div>':'';save()}
-function card(x,choose,owned){let isFav=s.favorites.includes(x.id),canCompare=s.compare.includes(x.id);let src=imageFor(x),picture=src?'<img loading="lazy" src="'+src+'" alt="'+x.name+'" onerror="this.style.display=\'none\';this.parentElement.innerHTML=\''+(x.kind==='phone'?phoneArt(x):categoryArt(x)).replace(/'/g,"\\'")+'\'">':(x.kind==='phone'?phoneArt(x):categoryArt(x));return '<article class="item"><div class="itemtop"><span class="pill">'+x.cat+'</span><span class="pill">'+(x.inspected?'Осмотрен':'Проверить')+'</span></div><div class="photo">'+picture+'</div><h4>'+x.name+'</h4><div class="meta">'+(x.condition||'Новый лот')+' · '+(x.defects?x.defects.length+' возможных дефекта':'каталог модели')+'</div><div class="price">'+fmt(choose?x.base:(owned?x.buyPrice:x.price))+'</div><div class="meta">'+(choose?'Выбери модель, чтобы найти предложения':('Рынок '+fmt(x.market)+' · '+(x.lock||'без проверки аккаунта')) )+'</div><div class="actions">'+(choose?'<button class="primary" onclick="findModel(\''+x.model.replace(/'/g,'')+'\')">Найти лоты</button>':'')+(owned?'<button onclick="openInspect('+x.id+',true)">Осмотр</button><button class="primary" onclick="openRepair('+x.id+')">Мастерская</button>':'')+(!choose&&!owned?'<button onclick="openInspect('+x.id+',false)">Осмотр</button><button class="primary" onclick="openTrade('+x.id+')">Торг</button>':'')+'</div><div class="actions"><button onclick="favorite(\''+x.id+'\')">'+(isFav?'♥ В избранном':'♡ Избранное')+'</button><button onclick="compare(\''+x.id+'\')">'+(canCompare?'✓ В сравнении':'⇄ Сравнить')+'</button></div><div class="meta" style="margin-top:6px">Иллюстрация устройства · характеристики и память указаны отдельно</div></article>'}
+function card(x,choose,owned){let isFav=s.favorites.includes(x.id),canCompare=s.compare.includes(x.id);let src=imageFor(x),fallback=x.kind==='phone'?phoneArt(x):categoryArt(x),picture=src?'<img loading="lazy" src="'+src+'" alt="'+x.name+'" onerror="this.onerror=null;this.style.display=\'none\';this.nextElementSibling.style.display=\'grid\'"><div class="photoFallback" style="display:none;width:100%;height:100%;place-items:center">'+fallback+'</div>':fallback;return '<article class="item"><div class="itemtop"><span class="pill">'+x.cat+'</span><span class="pill">'+(x.inspected?'Осмотрен':'Проверить')+'</span></div><div class="photo">'+picture+'</div><h4>'+x.name+'</h4><div class="meta">'+(x.condition||'Новый лот')+' · '+(x.defects?x.defects.length+' возможных дефекта':'каталог модели')+'</div><div class="price">'+fmt(choose?x.base:(owned?x.buyPrice:x.price))+'</div><div class="meta">'+(choose?'Выбери модель, чтобы найти предложения':('Рынок '+fmt(x.market)+' · '+(x.lock||'без проверки аккаунта')) )+'</div><div class="actions">'+(choose?'<button class="primary" onclick="findModel(\''+x.model.replace(/'/g,'')+'\')">Найти лоты</button>':'')+(owned?'<button onclick="openInspect('+x.id+',true)">Осмотр</button><button class="primary" onclick="openRepair('+x.id+')">Мастерская</button>':'')+(!choose&&!owned?'<button onclick="openInspect('+x.id+',false)">Осмотр</button><button class="primary" onclick="openTrade('+x.id+')">Торг</button>':'')+'</div><div class="actions"><button onclick="favorite(\''+x.id+'\')">'+(isFav?'♥ В избранном':'♡ Избранное')+'</button><button onclick="compare(\''+x.id+'\')">'+(canCompare?'✓ В сравнении':'⇄ Сравнить')+'</button></div><div class="meta" style="margin-top:6px">Иллюстрация устройства · характеристики и память указаны отдельно</div></article>'}
 function findModel(model){$('search').value=model;switchTab('market')}
 function switchTab(t){tab=t;document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.tab===t));$('search').value='';render()}
 document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>switchTab(b.dataset.tab));
