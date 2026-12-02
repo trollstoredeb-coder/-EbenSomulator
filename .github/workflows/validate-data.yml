@@ -20,3 +20,4 @@ jobs:
           node --check js/game.js
           node --check js/inspect.js
           node --check js/market.js
+          node --check js/repair.js
