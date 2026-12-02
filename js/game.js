@@ -54,12 +54,19 @@ const productImages={
   "Pixel 10 Pro":"https://assets.products-live.ao.com/Images/b8faf6cd-ca5f-46a0-87e4-f3659ebe2ca7/1280x1280/8300786be452132a99e7e07823070d799f336876_2.jpg",
   "Xiaomi 15 Ultra":"https://xiaomiofficial.hu/cdn/shop/files/Xiaomi-15-Ultra-Silver-Chrome-16_512-GB-1-1.jpg?v=1765484913",
   "PlayStation 5 Slim":"https://img-prd-pim.poorvika.com/product/Sony-playstation-5-slim-standard-d-chassi-white-Product-View.png",
-  "MacBook Air M3":"https://product.hstatic.net/200000763869/product/screenshot_2024-05-22_at_17.43.02_5c02c76d0b0546bb98a4e3379783e30e_master.png"
+  "MacBook Air M3":"https://product.hstatic.net/200000763869/product/screenshot_2024-05-22_at_17.43.02_5c02c76d0b0546bb98a4e3379783e30e_master.png",
+  "iPad Air M2":"https://quicktech.in/cdn/shop/files/iPadAir3_f13abe49-a7c4-48cd-8cb2-bcd241ef0e67.jpg?v=1716531962",
+  "JBL Charge 6":"https://www.jbl.com.mx/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw2d6b332c/LS_JBL_CHARGE_6_BLUE_3_4_LEFT_090_x1.png?sh=1605&sw=1605",
+  "AirPods Pro 2":"https://support.apple.com/library/APPLE/APPLECARE_ALLGEOS/SP880/sp880-airpods-Pro-2nd-gen.png",
+  "Sony WH-1000XM5":"https://www.sony.com.pe/image/6145c1d32e6ac8e63a46c912dc33c5bb?fmt=png-alpha&hei=880&wid=880",
+  "Apple Watch Series 10":"https://www.istoreil.co.il/media/catalog/product/a/p/apple_watch_series_10_46mm_lte_jet_black_aluminum_sport_band_black_pdp_image_position_1__wwen_2.jpg"
 };
 const productImageCredits={
   "iPhone 17 Pro":"Apple","iPhone 17 Pro Max":"Apple","Galaxy S25 Ultra":"Samsung Mobile Press",
   "iPhone 17":"Apple","Pixel 10 Pro":"AO.com","Xiaomi 15 Ultra":"Xiaomi Official Partner",
-  "PlayStation 5 Slim":"Poorvika","MacBook Air M3":"Mac247 Store"
+  "PlayStation 5 Slim":"Poorvika","MacBook Air M3":"Mac247 Store","iPad Air M2":"QuickTech",
+  "JBL Charge 6":"JBL","AirPods Pro 2":"Apple Support","Sony WH-1000XM5":"Sony",
+  "Apple Watch Series 10":"iStore"
 };
 function imageFor(x){return productImages[x.model]||null}
 function imageCredit(x){return productImageCredits[x.model]||""}
