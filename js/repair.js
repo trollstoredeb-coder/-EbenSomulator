@@ -42,6 +42,7 @@
   function openRepair(id){
     ensureWorkshop();
     const x=s.inventory.find(a=>a.id===id);if(!x)return;
+    modalItem={id,owned:true};
     if(!x.inspected)return toast("Сначала проведи диагностику");
     if(!(x.defects||[]).length)return toast("Устройство уже исправно");
     const options=x.defects.map((d,i)=>{
@@ -138,7 +139,7 @@
     save();render();toast("Готово ремонтов: "+ready.length);
   }
   const oldNextDay=window.nextDay;
-  if(typeof oldNextDay==="function")window.nextDay=function(){oldNextDay();finishRepairs()};
+  if(typeof oldNextDay==="function"){window.nextDay=function(){oldNextDay();finishRepairs()};const nextButton=$("next");if(nextButton)nextButton.onclick=window.nextDay;}
   window.repairCost=defect=>repairCost(defect,"standard");
   window.openRepair=openRepair;
   window.updateRepairQuote=updateRepairQuote;
