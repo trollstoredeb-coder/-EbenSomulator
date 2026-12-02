@@ -21,6 +21,7 @@
   if(!s.categoryTrends)s.categoryTrends=Object.fromEntries(categories.map(c=>[c,1]));
   if(!s.economyEvent)s.economyEvent={name:"Рынок открыт",desc:"Сегодня можно найти выгодные предложения.",cat:"Все",delta:0};
   if(!Number.isFinite(s.lastTaxDay))s.lastTaxDay=s.day;
+  if(!Number.isFinite(s.taxedProfit))s.taxedProfit=0;
  }
  function entry(type,amount,note){ensure();s.finance.ledger.unshift({day:s.day,type,amount:Math.round(amount),note});s.finance.ledger=s.finance.ledger.slice(0,100);if(amount<0)s.finance.expenses+=-amount;else s.finance.revenue+=amount}
  function recordSale(price,label){
@@ -39,8 +40,9 @@
  }
  function taxIfDue(){
   if(s.day-s.lastTaxDay<7)return;
-  const taxable=Math.max(0,s.profit-(s.finance.taxPaid||0));
+  const taxable=Math.max(0,s.profit-(s.taxedProfit||0));
   const tax=Math.round(taxable*.05);
+  s.taxedProfit=Math.max(s.taxedProfit||0,s.profit);
   s.lastTaxDay=s.day;
   if(tax>0){const paid=Math.min(s.cash,tax);s.cash-=paid;s.finance.taxPaid+=paid;entry("Налог на прибыль",-paid,"Игровой налог 5%");if(paid<tax){s.finance.unpaid+=tax-paid;entry("Налоговая задолженность",0,"Остаток начислен в долг");}}
  }
