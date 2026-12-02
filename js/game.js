@@ -59,14 +59,20 @@ const productImages={
   "JBL Charge 6":"https://www.jbl.com.mx/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw2d6b332c/LS_JBL_CHARGE_6_BLUE_3_4_LEFT_090_x1.png?sh=1605&sw=1605",
   "AirPods Pro 2":"https://support.apple.com/library/APPLE/APPLECARE_ALLGEOS/SP880/sp880-airpods-Pro-2nd-gen.png",
   "Sony WH-1000XM5":"https://www.sony.com.pe/image/6145c1d32e6ac8e63a46c912dc33c5bb?fmt=png-alpha&hei=880&wid=880",
-  "Apple Watch Series 10":"https://www.istoreil.co.il/media/catalog/product/a/p/apple_watch_series_10_46mm_lte_jet_black_aluminum_sport_band_black_pdp_image_position_1__wwen_2.jpg"
+  "Apple Watch Series 10":"https://www.istoreil.co.il/media/catalog/product/a/p/apple_watch_series_10_46mm_lte_jet_black_aluminum_sport_band_black_pdp_image_position_1__wwen_2.jpg",
+  "iPhone 16 Pro":"https://www.coolmatica.pt/store/314415-large_default/smartphone-apple-iphone-16-pro-16cm-63-dual-sim-ios-18-5g-usb-type-c-512gb-titanio.jpg",
+  "Galaxy S24 Ultra":"https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6570/6570300_sd.jpg",
+  "Xiaomi 14 Ultra":"https://s13emagst.akamaized.net/products/68813/68812653/images/res_0186d3ae6a23a2854bec7685cc6ae1b8.jpg?hash=0D939F46134DBCB8342EBBD84714ADD0&height=720&width=720",
+  "Redmi Note 14 Pro 5G":"https://i05.appmifile.com/732_item_de/08/01/2025/1e55fa3318b47332ee4ffb04385ae6ed.png?q=85&thumb=1",
+  "OnePlus 13":"https://www.proshop.fi/Images/1600x1200/3319811_ee96797ffbbb.png"
 };
 const productImageCredits={
   "iPhone 17 Pro":"Apple","iPhone 17 Pro Max":"Apple","Galaxy S25 Ultra":"Samsung Mobile Press",
   "iPhone 17":"Apple","Pixel 10 Pro":"AO.com","Xiaomi 15 Ultra":"Xiaomi Official Partner",
   "PlayStation 5 Slim":"Poorvika","MacBook Air M3":"Mac247 Store","iPad Air M2":"QuickTech",
   "JBL Charge 6":"JBL","AirPods Pro 2":"Apple Support","Sony WH-1000XM5":"Sony",
-  "Apple Watch Series 10":"iStore"
+  "Apple Watch Series 10":"iStore","iPhone 16 Pro":"Coolmatica","Galaxy S24 Ultra":"Best Buy",
+  "Xiaomi 14 Ultra":"eMAG","Redmi Note 14 Pro 5G":"Xiaomi","OnePlus 13":"Proshop"
 };
 function imageFor(x){return productImages[x.model]||null}
 function imageCredit(x){return productImageCredits[x.model]||""}
