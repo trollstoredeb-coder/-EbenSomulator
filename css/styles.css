@@ -47,3 +47,24 @@ body[data-theme="dark"] .category-tile{background:var(--card);color:var(--ink);b
 body[data-theme="dark"] .tile-icon{background:#2b3450}
 body[data-theme="lavender"] .apple{background:#805ad5}
 body[data-theme="mint"] .apple{background:#168b69}
+
+/* Диагностика устройства */
+.inspection-summary{display:flex;align-items:center;gap:14px;padding:14px;background:var(--soft);border:1px solid var(--line);border-radius:16px;margin:12px 0}
+.inspection-summary>div:first-child{display:flex;flex-direction:column;min-width:76px}.inspection-summary b{font-size:20px}.inspection-summary small,.inspection-card small{color:var(--muted);font-size:11px}
+.inspection-progress{height:8px;flex:1;background:var(--line);border-radius:20px;overflow:hidden}.inspection-progress i{display:block;height:100%;background:var(--blue);border-radius:20px}
+.inspection-actions{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.inspection-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:14px 0}
+.inspection-card{min-width:0;padding:13px;border:1px solid var(--line);border-radius:16px;background:var(--card);display:flex;flex-direction:column;gap:7px}
+.inspection-card-top{display:flex;align-items:center;justify-content:space-between}.inspection-icon{width:30px;height:30px;border-radius:10px;background:var(--soft);display:grid;place-items:center;font-size:17px}.inspection-price{font-size:10px;color:var(--muted)}
+.inspection-card>b{font-size:13px}.inspection-card>small{min-height:28px;line-height:1.35}.inspection-result{font-size:11px;line-height:1.4;min-height:32px}
+.inspection-pending{color:var(--muted)}.inspection-good{color:var(--green)}.inspection-bad{color:var(--red)}
+.inspection-card button{width:100%;font-size:11px;padding:8px}.inspection-card button:disabled,.inspection-actions button:disabled,.inspection-extra button:disabled{opacity:.55;cursor:default}
+.inspection-extra,.inspection-seller{padding:14px;border:1px solid var(--line);border-radius:16px;margin:12px 0;background:var(--soft)}
+.inspection-extra{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.inspection-extra .meta{margin:4px 0 0}
+.inspection-seller .field{margin:9px 0}.inspection-answer{padding:10px;border-radius:12px;background:var(--card);font-size:12px;line-height:1.45;margin-top:8px}
+.scratch-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:18px 0}
+.scratch-cell{height:74px;border-radius:14px;border:1px solid var(--line);background:var(--soft);font-size:24px;color:var(--muted)}
+.scratch-cell.scratch-found{background:#e8f7ed;color:var(--green);border-color:#9bd7ae}.scratch-cell.scratch-empty{opacity:.55}
+@media(max-width:560px){.inspection-grid{grid-template-columns:1fr}.inspection-card{padding:12px}.inspection-summary{gap:8px}.inspection-summary .pill{font-size:9px}.scratch-cell{height:64px}}
+body[data-theme="dark"] .inspection-card{background:var(--card)}
+body[data-theme="dark"] .scratch-cell.scratch-found{background:#173b29;color:#82d99e}
