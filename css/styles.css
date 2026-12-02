@@ -46,3 +46,19 @@ body[data-theme="dark"] .finance-cards>div,body[data-theme="dark"] .finance-even
 .career-note{font-size:10px;line-height:1.5;color:var(--muted);padding:11px;background:var(--soft);border-radius:12px;margin-top:13px}
 body[data-theme="dark"] .career-hero,body[data-theme="dark"] .career-icon,body[data-theme="dark"] .career-note{background:#242733}
 @media(max-width:420px){.career-row{gap:6px;padding:8px}.career-row button{padding:7px}.career-summary b{font-size:11px}.rank-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Этап 8 — настройки и доступность */
+.settings-heading{font-size:13px;margin:18px 0 8px}
+.setting-row{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 2px;border-bottom:1px solid var(--line);cursor:pointer}
+.setting-row span{min-width:0}.setting-row b,.setting-row small{display:block}.setting-row b{font-size:12px}.setting-row small{font-size:10px;color:var(--muted);margin-top:4px;line-height:1.4}
+.setting-row input{width:42px;height:24px;accent-color:var(--accent);flex:none}
+.settings-save,.settings-danger{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px;border:1px solid var(--line);border-radius:13px;margin:8px 0}
+.settings-save>div,.settings-danger>div{min-width:0}.settings-save b,.settings-danger b,.settings-save small,.settings-danger small{display:block}.settings-save b,.settings-danger b{font-size:12px}.settings-save small,.settings-danger small{font-size:10px;color:var(--muted);margin-top:4px;line-height:1.4}
+.settings-save button,.settings-danger button{font-size:11px;padding:8px 12px;flex:none}.settings-danger{border-color:#d98a8a}.settings-danger button{background:#b93b3b;color:white;border-color:#b93b3b}
+body.compact-ui .goods{gap:9px}body.compact-ui .item{padding:10px}body.compact-ui .photo{height:115px}body.compact-ui .category-bento{gap:7px}
+body.large-text{font-size:1.08em}body.large-text .meta,body.large-text .item small,body.large-text .setting-row small{font-size:12px}
+body.reduced-motion *,body.reduced-motion *::before,body.reduced-motion *::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+body[data-theme="lavender"]{--bg:#f6f2fb;--card:#fff;--soft:#eee7f7;--text:#282333;--muted:#777087;--line:#e2d9ed;--accent:#8964bd}
+body[data-theme="mint"]{--bg:#eff8f4;--card:#fff;--soft:#e1f1e9;--text:#20332a;--muted:#6b8175;--line:#d5e7dc;--accent:#368b68}
+body[data-theme="dark"]{--bg:#111318;--card:#1b1e26;--soft:#242733;--text:#f2f3f5;--muted:#a0a5b1;--line:#343945;--accent:#8caeff}
+@media(max-width:420px){.settings-save,.settings-danger{align-items:flex-start}.settings-save button,.settings-danger button{padding:7px 9px}}
