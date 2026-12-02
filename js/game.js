@@ -64,7 +64,12 @@ const productImages={
   "Galaxy S24 Ultra":"https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6570/6570300_sd.jpg",
   "Xiaomi 14 Ultra":"https://s13emagst.akamaized.net/products/68813/68812653/images/res_0186d3ae6a23a2854bec7685cc6ae1b8.jpg?hash=0D939F46134DBCB8342EBBD84714ADD0&height=720&width=720",
   "Redmi Note 14 Pro 5G":"https://i05.appmifile.com/732_item_de/08/01/2025/1e55fa3318b47332ee4ffb04385ae6ed.png?q=85&thumb=1",
-  "OnePlus 13":"https://www.proshop.fi/Images/1600x1200/3319811_ee96797ffbbb.png"
+  "OnePlus 13":"https://www.proshop.fi/Images/1600x1200/3319811_ee96797ffbbb.png",
+  "iPhone 15 Pro":"https://cellaphone.com.au/cdn/shop/files/639208-Product-0-I-638301466208518307_457bb3f7-42ab-4656-94b6-d03b948aeea6.jpg?v=1697579793&width=1920",
+  "Galaxy S23 Ultra":"https://cdn.mos.cms.futurecdn.net/PRnNDN2D6DppWNCQiJa2PV.jpg",
+  "Pixel 9 Pro":"https://static01.galaxus.com/productimages/3/0/3/0/3/5/1/0/6/9/0/1/1/3/3/0/0/8/2e802447-6dde-4d09-9605-2437b1e9c16f_cropped.jpg_sea.jpeg",
+  "Xiaomi 13 Ultra":"https://bizweb.dktcdn.net/thumb/1024x1024/100/506/962/products/xiaomi-13-ultra-cam.jpg?v=1760762640867",
+  "Redmi Note 13 Pro 5G":"https://mimarkt.pl/images/detailed/10/ocean-1_7wio-a8.png"
 };
 const productImageCredits={
   "iPhone 17 Pro":"Apple","iPhone 17 Pro Max":"Apple","Galaxy S25 Ultra":"Samsung Mobile Press",
@@ -72,7 +77,9 @@ const productImageCredits={
   "PlayStation 5 Slim":"Poorvika","MacBook Air M3":"Mac247 Store","iPad Air M2":"QuickTech",
   "JBL Charge 6":"JBL","AirPods Pro 2":"Apple Support","Sony WH-1000XM5":"Sony",
   "Apple Watch Series 10":"iStore","iPhone 16 Pro":"Coolmatica","Galaxy S24 Ultra":"Best Buy",
-  "Xiaomi 14 Ultra":"eMAG","Redmi Note 14 Pro 5G":"Xiaomi","OnePlus 13":"Proshop"
+  "Xiaomi 14 Ultra":"eMAG","Redmi Note 14 Pro 5G":"Xiaomi","OnePlus 13":"Proshop",
+  "iPhone 15 Pro":"Cellaphone","Galaxy S23 Ultra":"Android Central","Pixel 9 Pro":"Galaxus",
+  "Xiaomi 13 Ultra":"HaDang Mobile","Redmi Note 13 Pro 5G":"MiMarkt"
 };
 function imageFor(x){return productImages[x.model]||null}
 function imageCredit(x){return productImageCredits[x.model]||""}
