@@ -49,9 +49,18 @@ async function loadDeviceCatalog() {
 const productImages={
   "iPhone 17 Pro":"https://www.apple.com/ecc-shared/iphone-17-pro/images/overview/highlights/highlights_design_endframe__flnga0hibmeu_large.jpg",
   "iPhone 17 Pro Max":"https://www.apple.com/ecc-shared/iphone-17-pro/images/overview/highlights/highlights_design_endframe__flnga0hibmeu_large.jpg",
-  "Galaxy S25 Ultra":"https://api.samsungmobilepress.com/file/515828F7CDAC4DF062DBCB152FA6FB017602E0CC9078379C0E27644770D54F4F297E7E805E99F940AE1D73916BD3E426AA063CAB0D863151598728FEB42E60119952CE58DA24B8014D6CC947FCB97BE8CEF0449DC70517B868A96B3736A55737BD548ECEE8441F44715859C31565F4F03418701F96EE9031A0F66642A33FEC640AE44153234E71C7E8952D5D07020ED3"
+  "Galaxy S25 Ultra":"https://api.samsungmobilepress.com/file/515828F7CDAC4DF062DBCB152FA6FB017602E0CC9078379C0E27644770D54F4F297E7E805E99F940AE1D73916BD3E426AA063CAB0D863151598728FEB42E60119952CE58DA24B8014D6CC947FCB97BE8CEF0449DC70517B868A96B3736A55737BD548ECEE8441F44715859C31565F4F03418701F96EE9031A0F66642A33FEC640AE44153234E71C7E8952D5D07020ED3",
+  "iPhone 17":"https://www.apple.com/v/iphone-17/k/images/overview/welcome/hero_startframe__e9e7pcnguyqi_xlarge.jpg",
+  "Pixel 10 Pro":"https://assets.products-live.ao.com/Images/b8faf6cd-ca5f-46a0-87e4-f3659ebe2ca7/1280x1280/8300786be452132a99e7e07823070d799f336876_2.jpg",
+  "Xiaomi 15 Ultra":"https://xiaomiofficial.hu/cdn/shop/files/Xiaomi-15-Ultra-Silver-Chrome-16_512-GB-1-1.jpg?v=1765484913",
+  "PlayStation 5 Slim":"https://img-prd-pim.poorvika.com/product/Sony-playstation-5-slim-standard-d-chassi-white-Product-View.png",
+  "MacBook Air M3":"https://product.hstatic.net/200000763869/product/screenshot_2024-05-22_at_17.43.02_5c02c76d0b0546bb98a4e3379783e30e_master.png"
 };
-const productImageCredits={"iPhone 17 Pro":"Apple","iPhone 17 Pro Max":"Apple","Galaxy S25 Ultra":"Samsung Mobile Press"};
+const productImageCredits={
+  "iPhone 17 Pro":"Apple","iPhone 17 Pro Max":"Apple","Galaxy S25 Ultra":"Samsung Mobile Press",
+  "iPhone 17":"Apple","Pixel 10 Pro":"AO.com","Xiaomi 15 Ultra":"Xiaomi Official Partner",
+  "PlayStation 5 Slim":"Poorvika","MacBook Air M3":"Mac247 Store"
+};
 function imageFor(x){return productImages[x.model]||null}
 function imageCredit(x){return productImageCredits[x.model]||""}
 function phoneArt(x){let h=[...x.model].reduce((a,ch)=>a+ch.charCodeAt(0),0),colors=[['#d9e3ed','#7d8fa7'],['#e8d8ca','#a77f68'],['#d5d9d3','#778b7b'],['#d9d3eb','#8176a9'],['#252a33','#657080'],['#f0d7dc','#bd8291']][h%6],pro=/Pro|Ultra|Max|Fold/i.test(x.model);return '<svg viewBox="0 0 300 180" width="100%" height="100%" aria-label="'+x.model+'"><ellipse cx="150" cy="158" rx="105" ry="10" fill="#000" opacity=".08"/><g transform="translate(73 12) rotate(-10 48 78)"><rect width="96" height="154" rx="19" fill="#20232a"/><rect x="4" y="4" width="88" height="146" rx="16" fill="'+colors[0]+'"/><rect x="10" y="10" width="43" height="43" rx="12" fill="#20232a"/>'+(pro?'<circle cx="23" cy="23" r="8" fill="#111" stroke="#9ca3af" stroke-width="2"/><circle cx="42" cy="23" r="8" fill="#111" stroke="#9ca3af" stroke-width="2"/><circle cx="23" cy="42" r="8" fill="#111" stroke="#9ca3af" stroke-width="2"/>':'<circle cx="25" cy="27" r="9" fill="#111" stroke="#9ca3af" stroke-width="2"/><circle cx="43" cy="43" r="7" fill="#111" stroke="#9ca3af" stroke-width="2"/>')+'</g><g transform="translate(143 17) rotate(9 45 70)"><rect width="90" height="145" rx="19" fill="#20232a"/><rect x="4" y="4" width="82" height="137" rx="16" fill="'+colors[1]+'"/><rect x="36" y="8" width="18" height="5" rx="3" fill="#1d2430"/></g><text x="150" y="174" text-anchor="middle" font-size="9" fill="#727987" font-family="Arial">'+x.brand+'</text></svg>'}
