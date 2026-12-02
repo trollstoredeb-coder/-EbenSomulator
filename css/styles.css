@@ -32,3 +32,17 @@ body[data-theme="dark"] .repair-summary>div,body[data-theme="dark"] .repair-quot
 .finance-note{font-size:10px;line-height:1.5;color:var(--muted);padding:11px;background:var(--soft);border-radius:12px;margin-top:13px}
 body[data-theme="dark"] .finance-cards>div,body[data-theme="dark"] .finance-event,body[data-theme="dark"] .finance-note{background:#242733}
 @media(max-width:420px){.trend-row{grid-template-columns:85px 1fr 48px;font-size:10px}}
+
+/* Этап 7 — карьерная система */
+.career-hero{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:17px;border-radius:17px;background:var(--soft);border:1px solid var(--line);margin:14px 0}
+.career-hero small{font-size:9px;letter-spacing:.1em;color:var(--muted)}.career-hero h3{font-size:23px;margin:5px 0}.career-hero p{font-size:11px;color:var(--muted);margin:0}
+.career-level{font-size:9px;color:var(--muted);text-align:right}.career-level b{display:block;font-size:30px;color:var(--text)}
+.career-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.career-summary>div{padding:10px;border:1px solid var(--line);border-radius:12px;min-width:0}.career-summary small,.career-summary b{display:block}.career-summary small{font-size:9px;color:var(--muted)}.career-summary b{font-size:13px;margin-top:5px}
+.career-heading{font-size:14px;margin:19px 0 9px}.career-list{display:grid;gap:8px}
+.career-row{display:flex;align-items:center;gap:9px;padding:10px;border:1px solid var(--line);border-radius:13px}.career-icon{width:32px;height:32px;display:grid;place-items:center;border-radius:10px;background:var(--soft);font-size:17px;flex:none}
+.career-copy{flex:1;min-width:0}.career-copy b,.career-copy small{display:block}.career-copy b{font-size:12px}.career-copy small{font-size:10px;color:var(--muted);margin-top:3px}.career-row button{font-size:10px;padding:8px 10px;flex:none}.career-row button:disabled{opacity:.45;cursor:default}
+.career-track{height:5px;border-radius:9px;background:var(--soft);overflow:hidden;margin-top:6px}.career-track i{height:100%;display:block;background:var(--accent)}
+.rank-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.rank-step{padding:9px;border:1px solid var(--line);border-radius:11px;opacity:.48}.rank-step.reached{opacity:1;background:var(--soft)}.rank-step b,.rank-step span{display:block}.rank-step b{font-size:10px}.rank-step span{font-size:10px;margin-top:4px}
+.career-note{font-size:10px;line-height:1.5;color:var(--muted);padding:11px;background:var(--soft);border-radius:12px;margin-top:13px}
+body[data-theme="dark"] .career-hero,body[data-theme="dark"] .career-icon,body[data-theme="dark"] .career-note{background:#242733}
+@media(max-width:420px){.career-row{gap:6px;padding:8px}.career-row button{padding:7px}.career-summary b{font-size:11px}.rank-list{grid-template-columns:repeat(2,minmax(0,1fr))}}

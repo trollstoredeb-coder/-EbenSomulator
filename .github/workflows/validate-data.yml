@@ -22,3 +22,4 @@ jobs:
           node --check js/market.js
           node --check js/repair.js
           node --check js/economy.js
+          node --check js/progression.js
