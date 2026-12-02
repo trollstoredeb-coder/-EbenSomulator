@@ -68,3 +68,16 @@ body[data-theme="mint"] .apple{background:#168b69}
 @media(max-width:560px){.inspection-grid{grid-template-columns:1fr}.inspection-card{padding:12px}.inspection-summary{gap:8px}.inspection-summary .pill{font-size:9px}.scratch-cell{height:64px}}
 body[data-theme="dark"] .inspection-card{background:var(--card)}
 body[data-theme="dark"] .scratch-cell.scratch-found{background:#173b29;color:#82d99e}
+
+/* Переговоры и репутация продавцов */
+.neg-seller{display:flex;gap:13px;align-items:center;padding:14px;background:var(--soft);border:1px solid var(--line);border-radius:17px;margin:12px 0}
+.neg-avatar{width:54px;height:54px;display:grid;place-items:center;border-radius:17px;background:var(--card);font-size:30px;flex-shrink:0}
+.neg-person{min-width:0;flex:1}.neg-person p{margin:5px 0;font-size:12px;color:var(--muted);line-height:1.4}
+.neg-price-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0}.neg-price-row>div{padding:10px;border:1px solid var(--line);border-radius:13px;background:var(--card);min-width:0}
+.neg-price-row small,.neg-price-row b{display:block}.neg-price-row small{font-size:10px;color:var(--muted)}.neg-price-row b{font-size:14px;margin-top:5px;overflow-wrap:anywhere}
+.neg-patience{margin:12px 0}.neg-patience>div:first-child{display:flex;justify-content:space-between;font-size:12px;margin-bottom:7px}.neg-patience span{color:var(--muted)}
+.neg-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:12px 0}.neg-actions button{font-size:11px;padding:9px}
+.neg-chat{padding:13px;border-radius:14px;background:var(--soft);border:1px solid var(--line);font-size:13px;line-height:1.5;min-height:60px;margin:12px 0}
+.neg-location-note{font-size:11px;color:var(--muted);padding:8px 2px;line-height:1.4}.field>small{display:block;color:var(--muted);font-size:10px;margin-top:5px}
+.seller-review{padding:13px;border:1px solid var(--line);border-radius:14px;margin:9px 0;background:var(--card)}.seller-review>div{display:flex;justify-content:space-between;gap:8px}.seller-review>div span{color:#d99b25;letter-spacing:1px}.seller-review small{display:block;color:var(--muted);font-size:10px;margin-top:4px}.seller-review p{font-size:12px;margin:8px 0 0}
+@media(max-width:520px){.neg-price-row b{font-size:12px}.neg-price-row>div{padding:8px}.neg-seller{align-items:flex-start}}
