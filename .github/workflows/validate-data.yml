@@ -21,3 +21,4 @@ jobs:
           node --check js/inspect.js
           node --check js/market.js
           node --check js/repair.js
+          node --check js/economy.js

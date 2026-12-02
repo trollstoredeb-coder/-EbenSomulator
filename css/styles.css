@@ -16,3 +16,19 @@
 .part-row button{font-size:11px;padding:8px 11px}
 body[data-theme="dark"] .repair-summary>div,body[data-theme="dark"] .repair-quote>div,body[data-theme="dark"] .repair-note,body[data-theme="dark"] .part-icon{background:#242733}
 @media(max-width:480px){.repair-summary b{font-size:17px}.repair-summary>div{padding:9px}.part-row{gap:7px}.part-row button{padding:7px}}
+
+/* Этап 6 — финансовая панель и динамический рынок */
+.finance-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:14px 0}
+.finance-cards>div{padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--soft);min-width:0}
+.finance-cards small,.finance-cards b{display:block}.finance-cards small{font-size:10px;color:var(--muted)}.finance-cards b{font-size:17px;margin-top:5px}
+.finance-heading{font-size:14px;margin:18px 0 9px}
+.finance-event{padding:13px;border-radius:14px;background:var(--soft);border:1px solid var(--line)}
+.finance-event small,.finance-event b{display:block}.finance-event small{font-size:9px;letter-spacing:.08em;color:var(--muted)}.finance-event b{font-size:14px;margin-top:5px}.finance-event p{font-size:12px;color:var(--muted);margin:5px 0 0}
+.trend-list,.ledger-list{display:grid;gap:8px}.trend-row{display:grid;grid-template-columns:105px 1fr 55px;gap:8px;align-items:center;font-size:11px}
+.trend-track{height:8px;background:var(--soft);border-radius:9px;overflow:hidden}.trend-track i{height:100%;display:block;background:var(--accent);border-radius:9px}
+.up{color:#16834a}.down{color:#c34d4d}
+.ledger-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+.ledger-row>div{min-width:0}.ledger-row b,.ledger-row small{display:block}.ledger-row b{font-size:12px}.ledger-row small{font-size:10px;color:var(--muted);margin-top:3px}.ledger-row strong{font-size:12px;white-space:nowrap}
+.finance-note{font-size:10px;line-height:1.5;color:var(--muted);padding:11px;background:var(--soft);border-radius:12px;margin-top:13px}
+body[data-theme="dark"] .finance-cards>div,body[data-theme="dark"] .finance-event,body[data-theme="dark"] .finance-note{background:#242733}
+@media(max-width:420px){.trend-row{grid-template-columns:85px 1fr 48px;font-size:10px}}
