@@ -16,4 +16,7 @@ jobs:
       - name: Validate device database
         run: node validate-data.js
       - name: Check game JavaScript syntax
-        run: node --check js/game.js
+        run: |
+          node --check js/game.js
+          node --check js/inspect.js
+          node --check js/market.js
