@@ -179,3 +179,9 @@ body[data-theme="lavender"]{--bg:#f6f2fb;--card:#fff;--soft:#eee7f7;--text:#2823
 body[data-theme="mint"]{--bg:#eff8f4;--card:#fff;--soft:#e1f1e9;--text:#20332a;--muted:#6b8175;--line:#d5e7dc;--accent:#368b68}
 body[data-theme="dark"]{--bg:#111318;--card:#1b1e26;--soft:#242733;--text:#f2f3f5;--muted:#a0a5b1;--line:#343945;--accent:#8caeff}
 @media(max-width:420px){.settings-save,.settings-danger{align-items:flex-start}.settings-save button,.settings-danger button{padding:7px 9px}}
+
+/* Реальные фото устройств и подпись источника */
+.photo{position:relative}
+.photo img{display:block;width:100%;height:100%;object-fit:contain;padding:7px;transition:transform .28s ease}
+.item:hover .photo img{transform:scale(1.035)}
+.photo-credit{margin:-5px 2px 7px;text-align:right;color:var(--muted);font-size:8px;letter-spacing:.01em}
